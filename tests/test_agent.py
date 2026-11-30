@@ -178,6 +178,10 @@ check("calculator: unknown operation, wrong number of figures, junk and a zero b
            {"op": "percent_change", "values": [0, 331839]}, {"values": [1, 2]}, "junk") == [])
 check("calculator: operands must match exactly (999,999 is refused even though 1,000,000 is in the excerpts)",
       calculator.compute([{"op": "difference", "values": [999999, 331839]}], CONTEXT + " 1,000,000") == [])
+long_label = "difference between research and development expenses " * 5
+r = calc({"op": "sum", "values": [814000, 223000], "label": long_label})
+check("calculator: a long label is shortened between words, never inside one",
+      r and len(r[0]["label"]) <= calculator.LABEL_LIMIT and long_label.startswith(r[0]["label"] + " "), str(r))
 check("calculator: good requests survive next to bad ones", len(calc({"op": "sum", "values": [814000, 223000]}, {"op": "sum", "values": [1, 2]})) == 1)
 
 # ---------------------------------------------------------------- the calculation step inside the agent

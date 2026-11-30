@@ -22,7 +22,7 @@ Ask questions about the annual reports of Apple, Microsoft, Amazon, Tesla and Ac
 - Refuses hypothetical "what if" questions
 - Calculates margins, differences and shares only from reported figures
 
-**Agent (optional, API only: `"agent": true`)**
+**Agent (automatic in the chat page; `"agent": true` in the API)**
 
 For comparisons across companies or years:
 1. Decides whether the question needs splitting (up to 6 company-years)
@@ -31,7 +31,7 @@ For comparisons across companies or years:
 4. Computes differences, sums and percentage changes in code, using only figures found in the excerpts
 5. Merges the parts, says what could not be answered, and verifies the final answer again
 
-It uses several model calls per question, so it is off by default.
+A split question uses several model calls, so the API leaves the agent off unless asked. Single-company, single-year questions take the normal path.
 
 **API and web page**
 - Chat page with feedback buttons; add `?details` to the address to see the evidence behind answers
@@ -87,4 +87,4 @@ python tests/test_api.py          # also: test_agent, test_fallback, test_guardr
 python evaluate.py --help         # accuracy evaluation (uses API quota)
 ```
 
-CI runs linting, 122 offline checks and a Docker build on every push. Deployment notes are in [DEPLOY.md](DEPLOY.md); the project is not currently hosted.
+CI runs linting, 123 offline checks and a Docker build on every push. Deployment notes are in [DEPLOY.md](DEPLOY.md); the project is not currently hosted.

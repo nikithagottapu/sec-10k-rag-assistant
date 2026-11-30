@@ -6,11 +6,13 @@ text the merged answer may quote (and that the figure check accepts). A figure t
 an unknown operation or a wrong number of figures is dropped, not guessed.
 """
 import re
+import textwrap
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 
 import guardrails as G
 
 OPS = {"difference": (2, 2), "sum": (2, 6), "percent_change": (2, 2)}  # operation -> (fewest, most) figures
+LABEL_LIMIT = 160  # characters kept from the model's description of a calculation
 
 
 _FIGURE = re.compile(r"^\s*\(?\s*(-?)\s*\$?\s*(\d[\d,]*(?:\.\d+)?)\s*(?:million|billion|thousand|m|bn|k)?\s*\)?\s*$", re.I)
@@ -55,7 +57,8 @@ def compute(requests, context):
             values = [_decimal(v) for v in raw]
             if any(v is None or not _in_context(v, context_values) for v in values):
                 continue  # a figure the filing does not contain: never calculate with it
-            label = str(req.get("label", op))[:80]
+            # shortened only at a word boundary: the merged answer may repeat the label to the reader
+            label = textwrap.shorten(str(req.get("label", op)), LABEL_LIMIT, placeholder="") or op
         except (KeyError, TypeError, ValueError):
             continue
 

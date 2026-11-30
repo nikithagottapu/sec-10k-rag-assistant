@@ -362,7 +362,9 @@ async function ask(question) {
   $("question").value = ""; updateComposer();
   scrollToEnd();
 
-  const body = { question };   // no filters and no search-method choice: the server detects the company and year from the question and uses the best measured method
+  // No filters, search-method or agent choice: the server detects the company and year, and the agent splits only
+  // questions that span several companies or years (a single company and year takes the plain pipeline).
+  const body = { question, agent: true };
   let ok = false;
   try {
     const res = await fetch("/ask", { method: "POST", headers: headers(), body: JSON.stringify(body) });
