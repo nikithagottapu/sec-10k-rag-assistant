@@ -1,0 +1,4 @@
+# Linting and tests (used by CI). Not needed in the API image.
+-r requirements.txt
+httpx==0.28.1  # used by FastAPI's test client
+ruff==0.17.6

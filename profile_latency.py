@@ -101,7 +101,6 @@ def main():
     for f in (ask.QUERY_CACHE, ask.ANSWER_CACHE):
         f.unlink(missing_ok=True)
 
-    usage = []  # token usage of every model call, in order
     real_generate, real_embed = client.models.generate_content, client.models.embed_content
 
     def generate(*args, **kwargs):
@@ -181,7 +180,6 @@ def main():
         print(f"   time from process start to first retrieval: {sum(cold[k] for k in ('import_code', 'open_index', 'make_client', 'first_query')):.2f} s")
 
     print("\nE. CALLS, TOKENS AND COST per question that reaches the model (guardrails on)")
-    n = len(to_model)
     t_in = statistics.mean(r["tokens_in"] for r in to_model); t_out = statistics.mean(r["tokens_out"] for r in to_model)
     cost = statistics.mean(r["cost"] for r in to_model)
     print(f"   model calls: 1 | embedding calls: 1 | input tokens: {t_in:,.0f} (max {max(r['tokens_in'] for r in to_model):,.0f}) | output incl. thinking: {t_out:,.0f}")

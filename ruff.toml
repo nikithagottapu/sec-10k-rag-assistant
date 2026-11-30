@@ -1,0 +1,6 @@
+# Lint for real mistakes (syntax errors, undefined or unused names, bad comparisons), not style.
+target-version = "py311"
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E702"]  # two short statements on one line are used deliberately in places

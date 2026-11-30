@@ -286,7 +286,7 @@ def main():
             print(f"note: {len(used)} of {len(entries)} '{name}' answers used the backup model: {' '.join(used)}")
 
     types = sorted({q["type"] for q in questions} - {"abstain"})
-    print(f"\nrecall / answer by question type")
+    print("\nrecall / answer by question type")
     print(f"{'config':<15}" + "".join(f"{t:>14}" for t in types))
     for name, entries in results.items():
         cells = []

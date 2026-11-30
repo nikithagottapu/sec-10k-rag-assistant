@@ -145,7 +145,7 @@ def main():
     t_in = [r["tokens_in"] for r in firsts]
     t_out = [r["tokens_out"] for r in firsts]
     cost = [r["cost"] for r in firsts]
-    print(f"\nTOKENS AND COST per question that reaches the model")
+    print("\nTOKENS AND COST per question that reaches the model")
     print(f"   {'':<40}{'mean':>10}{'p50':>10}{'p90':>10}{'p95':>10}{'max':>10}")
     for name, vals, fmt in [("input tokens", t_in, "{:10,.0f}"), ("output tokens (incl. thinking)", t_out, "{:10,.0f}"), ("cost, dollars", cost, "{:10.5f}")]:
         cells = [statistics.mean(vals), percentile(vals, 50), percentile(vals, 90), percentile(vals, 95), max(vals)]
