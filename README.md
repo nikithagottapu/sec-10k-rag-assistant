@@ -70,13 +70,28 @@ With Docker, after building the index: `docker build -t sec-qa .` then `docker r
 
 ## Results
 
-| Test | Result |
-|---|---|
-| Vector vs hybrid vs keyword search (31 held-out questions) | answer accuracy 96% vs 89% vs 78%; recall 98% vs 91% vs 59% |
-| Agent vs plain pipeline (25 answerable comparison and metric questions) | 23 vs 20 correct |
-| "What if" questions (16) | all refused |
+### Accuracy
 
-These are small test sets, mostly run once, and some were used while tuning. The agent comparison is an indication, not proof.
+| Test | Recall | Right filing | Answer | Abstain | Wrongly refused |
+|---|---|---|---|---|---|
+| Plain pipeline, 31 held-out questions | 98% | 100% | 96% | 100% | – |
+| Plain pipeline, 29 comparison and metric questions | 92% | – | 80% (20/25) | – | 8% (2/25) |
+| Agent, same 29 questions | 100% | 97% | 92% (23/25) | 100% | 4% (1/25) |
+| "What if" questions | – | – | – | 16/16 refused | – |
+
+Search methods on the held-out set (vector / hybrid / keyword): answer 96% / 89% / 78%, recall 98% / 91% / 59%.
+
+### Speed, cost and capacity
+
+| Measure | Result |
+|---|---|
+| Response time, plain pipeline, uncached | typical (p50) 3.1 s, p95 4.7 s |
+| Local retrieval time | 26 ms, down from 197 ms |
+| Cost per 1,000 plain questions | about $4.43, calculated from token use and list prices |
+| Agent compared with plain | about 5 model calls and 3–4 times the response time |
+| API load test | about 27 requests per second, with the model call simulated |
+
+*Small test sets, mostly run once; the 29-question set was tuned against, and a backup model wrote 11 of its agent answers. Held-out, speed, cost and load figures predate the latest changes.*
 
 ## Tests
 
