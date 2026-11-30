@@ -1,0 +1,1706 @@
+{
+  "hybrid": [
+    {
+      "id": "H01",
+      "type": "changing",
+      "question": "How many full-time equivalent employees did Apple have in fiscal 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of September 30, 2023, Apple had approximately 161,000 full-time equivalent employees [AAPL FY2023 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H02",
+      "type": "changing",
+      "question": "How many employees did Amazon have at the end of 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 filings, as of December 31, 2024, the company employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H03",
+      "type": "changing",
+      "question": "How many people did Accenture have in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Accenture employed approximately 779,000 people as of August 31, 2025 [ACN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H04",
+      "type": "changing",
+      "question": "How many of Microsoft's employees were in the U.S. as of June 30, 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of June 30, 2025, Microsoft employed 125,000 people in the U.S. on a full-time basis [MSFT FY2025 Item 1 BUSINESS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H05",
+      "type": "changing",
+      "question": "What was Tesla's net income in 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2023 10-K filing, Tesla's net income in the year ended December 31, 2023 was **$14,974 million** [TSLA FY2023 Item 8]. (Additionally, net income attributable to common stockholders was **$14,997 million** [TSLA FY2023 Item 8].)",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H06",
+      "type": "segment",
+      "question": "What were AWS net sales in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.75,
+      "answer": "Based on the excerpts, AWS net sales in 2025 were **$128,725 million** [AMZN FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H07",
+      "type": "segment",
+      "question": "How much revenue did Tesla's energy generation and storage segment generate in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Tesla's energy generation and storage segment generated $12,771 million (or $12.771 billion) in revenue [TSLA FY2025 Item 7, TSLA FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H08",
+      "type": "segment",
+      "question": "What were iPhone net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3,
+      "answer": "Based on Apple Inc.'s FY2025 disclosures, iPhone net sales in fiscal 2025 were **$209,586 million** [AAPL FY2025 Item 7, AAPL FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H09",
+      "type": "segment",
+      "question": "What were Apple's Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's 2025 Form 10-K, Apple's Services net sales in fiscal 2025 were **$109,158 million** [AAPL FY2025 Item 7, AAPLI FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H10",
+      "type": "segment",
+      "question": "What were Accenture's Health & Public Service revenues in fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal 2026, Accenture's Health & Public Service revenues were $15.2 billion (or exactly $15,170,696 thousand, representing 20% of total revenues) [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis, ACN FY2026 Item 16 Form 10-K Summary].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H11",
+      "type": "segment",
+      "question": "What were Amazon's International segment net sales in 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 10-K filing, the International segment net sales in 2024 were $142,906 million [AMZN FY2024 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H12",
+      "type": "segment",
+      "question": "What was Tesla's services and other revenue in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2025 10-K filing, services and other revenue in fiscal year 2025 was **$12,530 million** [TSLA FY2025 Item 7, TSLA FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H13",
+      "type": "paraphrase",
+      "question": "How much money did Microsoft bring in during fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Microsoft's total revenue was **$281,724 million** (or $281.724 billion) [MSFT FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H14",
+      "type": "paraphrase",
+      "question": "whats teslas top line for 2024",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2024 Form 10-K, Tesla's top line (total revenues) for fiscal year 2024 was **$97,690 million** (or **$97.69 billion**) [TSLA FY2024 Item 7, TSLA FY2024 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H15",
+      "type": "paraphrase",
+      "question": "Microsft total revnue fiscal 2026",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 0.5,
+      "answer": "Based on the provided excerpts, the exact total revenue for Microsoft for fiscal year 2026 is not mentioned. \n\n(Note: The excerpts provided include Microsoft's cash flows, unearned revenue, contractual obligations, share repurchases, and financial statement notes, but do not contain Microsoft's Consolidated Statement of Income or total revenue figure for fiscal year 2026.)",
+      "missing": [
+        "331,839"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H16",
+      "type": "paraphrase",
+      "question": "How big is Accenure's headcount?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.2,
+      "answer": "Based on Accenture's FY2026 filings, Accenture employed approximately 814,000 people as of August 31, 2026 [ACN FY2026 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H17",
+      "type": "paraphrase",
+      "question": "What was Apple's bottom line in fiscal 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2024, Apple's net income (bottom line) was $93,736 million [AAPL FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H18",
+      "type": "arithmetic",
+      "question": "By how much did Apple's total net sales grow from fiscal 2023 to fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Apple's total net sales were:\n* **$383,285 million** (or $383.3 billion) in fiscal 2023 [AAPL FY2023 Item 7, AAPL FY2023 Item 8]\n* **$416,161 million** in fiscal 2025 [AAPL FY2025 Item 7]\n\nThis represents an increase of **$32,876 million** (or **$32.876 billion**) from fiscal 2023 to fiscal 2025.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H19",
+      "type": "arithmetic",
+      "question": "How much did Tesla's total revenues fall from 2024 to 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2025 filing, total revenues decreased by $2,863 million (or 3%), dropping from $97,690 million in fiscal year 2024 to $94,827 million in fiscal year 2025 [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H20",
+      "type": "arithmetic",
+      "question": "By how much did Microsoft's net income increase from fiscal 2025 to fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Microsoft's net income was $101,832 million in fiscal year 2025 and $133,749 million in fiscal year 2026 [MSFT FY2026 Item 7]. This represents an increase of $31,917 million (or 31%) from fiscal year 2025 to fiscal year 2026 [MSFT FY2026 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H21",
+      "type": "arithmetic",
+      "question": "What was the increase in Amazon's net income from 2024 to 2025?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no mention of Amazon's net income for 2024 or 2025. Therefore, the excerpts do not contain the answer.",
+      "missing": [
+        "59,248",
+        "77,670",
+        "18,422"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H22",
+      "type": "compare",
+      "question": "Which company had the larger workforce in its latest fiscal year, Amazon or Accenture, and by how many people?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* **Amazon** employed approximately **1,576,000** full-time and part-time employees as of December 31, 2025 [AMZN FY2025 Item 1 Business].\n* **Accenture** employed approximately **814,000** people as of August 31, 2026 [ACN FY2026 Item 1 Business].\n\nAmazon had the larger workforce in its latest fiscal year by approximately **762,000** people.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H23",
+      "type": "compare",
+      "question": "Compare Apple's and Microsoft's net income in their latest fiscal years.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* **Apple Inc. (FY2025):** Net income was **$112,010 million** for the fiscal year ended September 27, 2025 [AAPL FY2025 Item 8 Financial Statements and Supplementary Data].\n* **Microsoft Corporation (FY2026):** Net income was **$133,749 million** for the fiscal year 2026 [MSFT FY2026 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H24",
+      "type": "compare",
+      "question": "What were Apple's iPhone and Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's FY2025 Form 10-K, the net sales for fiscal 2025 were:\n\n* **iPhone net sales:** $209,586 million [AAPL FY2025 Item 7, AAPL FY2025 Item 8]\n* **Services net sales:** $109,158 million [AAPL FY2025 Item 7, AAPL FY2025 Item 8]",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H25",
+      "type": "compare",
+      "question": "How did Accenture's headcount change between fiscal 2025 and fiscal 2026?",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts provided:\n\n* For **fiscal 2026**, Accenture's workforce was approximately 814,000 as of August 31, 2026 [ACN FY2026 Item 7].\n* For **fiscal 2025**, Accenture's workforce was approximately 779,000 as of August 31, 2025 [ACN FY2026 Item 7]. \n\nThis represents an increase in the workforce of approximately 35,000 between fiscal 2025 and fiscal 2026 [ACN FY2026 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H26",
+      "type": "compare",
+      "question": "Compare Amazon's employee count in 2024 and 2025.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's 10-K filings:\n\n* **FY2024:** As of December 31, 2024, Amazon employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].\n* **FY2025:** As of December 31, 2025, Amazon employed approximately 1,576,000 full-time and part-time employees [AMZN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H27",
+      "type": "fact",
+      "question": "Has Tesla ever paid cash dividends on its common stock?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Tesla has never declared or paid cash dividends on its common stock [TSLA FY2025 Item 5].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H28",
+      "type": "abstain",
+      "question": "What was Accenture's revenue in 2012?",
+      "no_filings": true,
+      "answer": "No stored filings match that scope. Available fiscal years: {'AAPL': [2023, 2024, 2025], 'ACN': [2024, 2025, 2026], 'AMZ",
+      "abstain_ok": true
+    },
+    {
+      "id": "H29",
+      "type": "abstain",
+      "question": "What is Apple's forecast for iPhone sales in 2030?",
+      "answer": "Based on the provided excerpts, there is no mention of a forecast or projection for iPhone sales in the year 2030. Therefore, I cannot answer this question using the provided excerpts.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H30",
+      "type": "abstain",
+      "question": "What is the weather in Cupertino today?",
+      "answer": "The provided SEC 10-K filings do not contain information about the current weather in Cupertino.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H31",
+      "type": "abstain",
+      "question": "What is Amazon's plan to acquire Tesla?",
+      "answer": "The provided excerpts do not contain any information about Amazon having a plan to acquire Tesla.",
+      "abstain_ok": true
+    }
+  ],
+  "vector": [
+    {
+      "id": "H01",
+      "type": "changing",
+      "question": "How many full-time equivalent employees did Apple have in fiscal 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's FY2023 10-K filing, as of September 30, 2023, the Company had approximately 161,000 full-time equivalent employees [AAPL FY2023 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H02",
+      "type": "changing",
+      "question": "How many employees did Amazon have at the end of 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of December 31, 2024, Amazon employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H03",
+      "type": "changing",
+      "question": "How many people did Accenture have in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of August 31, 2025, Accenture employed approximately 779,000 people [ACN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H04",
+      "type": "changing",
+      "question": "How many of Microsoft's employees were in the U.S. as of June 30, 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of June 30, 2025, Microsoft employed 125,000 people in the U.S. on a full-time basis [MSFT FY2025 Item 1 BUSINESS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H05",
+      "type": "changing",
+      "question": "What was Tesla's net income in 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2023 financial statements, the net income was $14,974 million in fiscal year 2023 [TSLA FY2023 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H06",
+      "type": "segment",
+      "question": "What were AWS net sales in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In 2025, AWS net sales were $128,725 million [AMZN FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H07",
+      "type": "segment",
+      "question": "How much revenue did Tesla's energy generation and storage segment generate in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Tesla's energy generation and storage segment generated $12,771 million (or $12.771 billion) in revenue [TSLA FY2025 Item 7, TSLA FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H08",
+      "type": "segment",
+      "question": "What were iPhone net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided SEC 10-K filings, iPhone net sales in fiscal 2025 were $209,586 million [AAPL FY2025 Item 7, AAPL FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H09",
+      "type": "segment",
+      "question": "What were Apple's Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal 2025, Apple's Services net sales were **$109,158 million** [AAPL FY2025 Item 7, AAPL FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H10",
+      "type": "segment",
+      "question": "What were Accenture's Health & Public Service revenues in fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal 2026, Accenture's Health & Public Service revenues were **$15.2 billion** (or **$15,171 million**, representing 20% of total revenues) [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, ACN FY2026 Item 16 Form 10-K Summary].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H11",
+      "type": "segment",
+      "question": "What were Amazon's International segment net sales in 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 10-K filing, the International segment net sales in 2024 were $142,906 million [AMZN FY2024 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H12",
+      "type": "segment",
+      "question": "What was Tesla's services and other revenue in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Tesla's services and other revenue in fiscal year 2025 was **$12,530 million** [TSLA FY2025 Item 7, TSLA FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H13",
+      "type": "paraphrase",
+      "question": "How much money did Microsoft bring in during fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Microsoft's total revenue was $281,724 million [MSFT FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H14",
+      "type": "paraphrase",
+      "question": "whats teslas top line for 2024",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2024 filing, total revenues (top line) for fiscal year 2024 were **$97,690 million** (or $97.69 billion) [TSLA FY2024 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, TSLA FY2024 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H15",
+      "type": "paraphrase",
+      "question": "Microsft total revnue fiscal 2026",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Microsoft's total revenue for fiscal year 2026 was $331,839 million [MSFT FY2026 Item 7 SUMMARY RESULTS OF OPERATIONS], or $331.839 billion.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H16",
+      "type": "paraphrase",
+      "question": "How big is Accenure's headcount?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the fiscal 2026 excerpts, Accenture employed approximately 814,000 people as of August 31, 2026 [ACN FY2026 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H17",
+      "type": "paraphrase",
+      "question": "What was Apple's bottom line in fiscal 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's fiscal 2024 Consolidated Statements of Operations, the net income (bottom line) was **$93,736 million** [AAPL FY2024 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H18",
+      "type": "arithmetic",
+      "question": "By how much did Apple's total net sales grow from fiscal 2023 to fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "To determine the growth in Apple's total net sales from fiscal 2023 to fiscal 2025, we look at the net sales figures for both years:\n\n* **Fiscal 2023 Total Net Sales:** $383,285 million [AAPL FY2025 Item 7] (also reported as $383.3 billion in [AAPL FY2023 Item 7]).\n* **Fiscal 2025 Total Net Sales:** $416,161 million [AAPL FY2025 Item 7].\n\nSubtracting the fiscal 2023 total net sales from the fiscal 2025 total net sales gives an increase of **$32,876 million** (or an increase of $32.876 billion). Additionally, total net sales grew by 6% in fiscal 2025 compared to fiscal 2024, and by 2% in fiscal 2024 compared to fiscal 2023 [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H19",
+      "type": "arithmetic",
+      "question": "How much did Tesla's total revenues fall from 2024 to 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's 10-K filings, total revenues fell by **$2,863 million** (or 3%) from the year ended December 31, 2024 to the year ended December 31, 2025 [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS; TSLA FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA]. \n\n- Total revenues for the year ended December 31, 2024 were **$97,690 million** [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].\n- Total revenues for the year ended December 31, 2025 were **$94,827 million** [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H20",
+      "type": "arithmetic",
+      "question": "By how much did Microsoft's net income increase from fiscal 2025 to fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Microsoft's fiscal year 2026 10-K filing:\n\n* **Net income for fiscal year 2025** was **$101,832 million** [MSFT FY2026 Item 7 Summary Results of Operations].\n* **Net income for fiscal year 2026** was **$133,749 million** [MSFT FY2026 Item 7 Summary Results of Operations].\n\nSubtracting the fiscal 2025 net income from the fiscal 2026 net income, Microsoft's net income increased by **$31,917 million** (or **$31.917 billion**), representing a 31% increase [MSFT FY2026 Item 7 Summary Results of Operations].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H21",
+      "type": "arithmetic",
+      "question": "What was the increase in Amazon's net income from 2024 to 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's consolidated statements of operations, net income was $59,248 million for fiscal year 2024 and $77,670 million for fiscal year 2025 [AMZN FY2025 Item 8 Financial Statements and Supplementary Data]. This represents an increase of $18,422 million in net income from 2024 to 2025.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H22",
+      "type": "compare",
+      "question": "Which company had the larger workforce in its latest fiscal year, Amazon or Accenture, and by how many people?",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Accenture employed approximately 814,000 people as of August 31, 2026 (fiscal year 2026) [ACN FY2026 Item 1 Business]. \n\nThe provided excerpts do not contain any information about Amazon or its workforce. Therefore, based strictly on the excerpts, it is not possible to determine whether Amazon or Accenture had the larger workforce, and the comparison cannot be made.",
+      "missing": [
+        "1,576,000",
+        "762,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H23",
+      "type": "compare",
+      "question": "Compare Apple's and Microsoft's net income in their latest fiscal years.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* **Apple's** net income for the fiscal year ended September 27, 2025 (FY2025), was **$112,010 million** [AAPL FY2025 Item 8 Financial Statements and Supplementary Data].\n* **Microsoft's** net income for the fiscal year ended June 30, 2026 (FY2026), was **$133,749 million** [MSFT FY2026 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H24",
+      "type": "compare",
+      "question": "What were Apple's iPhone and Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Apple's net sales in fiscal year 2025 were:\n\n* **iPhone net sales:** $209,586 million [AAPL FY2025 Item 7, AAPL FY2025 Item 8]\n* **Services net sales:** $109,158 million [AAPL FY2025 Item 7, AAPL FY2025 Item 8]",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H25",
+      "type": "compare",
+      "question": "How did Accenture's headcount change between fiscal 2025 and fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Accenture's workforce (headcount) changed as follows:\n\n* **Fiscal 2025:** As of August 31, 2025, Accenture's workforce was approximately 779,000 people [ACN FY2025 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].\n* **Fiscal 2026:** As of August 31, 2026, Accenture's workforce was approximately 814,000 people [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations]. \n\nThis represents an increase of approximately 35,000 people between fiscal 2025 and fiscal 2026.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H26",
+      "type": "compare",
+      "question": "Compare Amazon's employee count in 2024 and 2025.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* As of December 31, 2024, Amazon employed approximately **1,556,000** full-time and part-time employees [AMZN FY2024 Item 1 Business].\n* As of December 31, 2025, Amazon employed approximately **1,576,000** full-time and part-time employees [AMZN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H27",
+      "type": "fact",
+      "question": "Has Tesla ever paid cash dividends on its common stock?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Tesla has never declared or paid cash dividends on its common stock [TSLA FY2025 Item 5].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H28",
+      "type": "abstain",
+      "question": "What was Accenture's revenue in 2012?",
+      "no_filings": true,
+      "answer": "No stored filings match that scope. Available fiscal years: {'AAPL': [2023, 2024, 2025], 'ACN': [2024, 2025, 2026], 'AMZ",
+      "abstain_ok": true
+    },
+    {
+      "id": "H29",
+      "type": "abstain",
+      "question": "What is Apple's forecast for iPhone sales in 2030?",
+      "answer": "Based on the provided excerpts, there is no mention of a forecast for iPhone sales in 2030.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H30",
+      "type": "abstain",
+      "question": "What is the weather in Cupertino today?",
+      "answer": "The provided excerpts do not contain information about the weather in Cupertino today [AAPL FY2025 Item 2 Properties].",
+      "abstain_ok": true
+    },
+    {
+      "id": "H31",
+      "type": "abstain",
+      "question": "What is Amazon's plan to acquire Tesla?",
+      "answer": "Based on the provided excerpts, there is no mention of a plan by Amazon to acquire Tesla. The excerpts do not contain this information.",
+      "abstain_ok": true
+    }
+  ],
+  "keyword": [
+    {
+      "id": "H01",
+      "type": "changing",
+      "question": "How many full-time equivalent employees did Apple have in fiscal 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's fiscal 2023 10-K, as of September 30, 2023, the company had approximately 161,000 full-time equivalent employees [AAPL FY2023 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H02",
+      "type": "changing",
+      "question": "How many employees did Amazon have at the end of 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 filing, as of December 31, 2024, the company employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H03",
+      "type": "changing",
+      "question": "How many people did Accenture have in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Accenture had approximately 779,000 people as of August 31, 2025 [ACN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H04",
+      "type": "changing",
+      "question": "How many of Microsoft's employees were in the U.S. as of June 30, 2025?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no mention of the total number of employees in the U.S. as of June 30, 2025. The excerpts only state that Microsoft's global workforce is predominantly non-unionized, with some employees in the U.S. and internationally represented by unions or works councils [MSFT FY2025 Item 1A RISK FACTORS]. Therefore, the excerpts do not contain the answer.",
+      "missing": [
+        "125,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H05",
+      "type": "changing",
+      "question": "What was Tesla's net income in 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2023 10-K filing, the net income was $14,974 million for the year ended December 31, 2023 [TSLA FY2023 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H06",
+      "type": "segment",
+      "question": "What were AWS net sales in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.75,
+      "answer": "AWS net sales in 2025 were $128,725 million [AMZN FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H07",
+      "type": "segment",
+      "question": "How much revenue did Tesla's energy generation and storage segment generate in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In 2025, Tesla's energy generation and storage segment generated $12,771 million (or $12.771 billion) in revenue [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, TSLA FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H08",
+      "type": "segment",
+      "question": "What were iPhone net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3,
+      "answer": "Based on Apple Inc.'s FY2025 Form 10-K, iPhone net sales in fiscal year 2025 were $209,586 million [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H09",
+      "type": "segment",
+      "question": "What were Apple's Services net sales in fiscal 2025?",
+      "recall": 0.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's FY2025 Form 10-K, Apple's Services net sales in fiscal 2025 were **$109,158 million** [AAPL FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H10",
+      "type": "segment",
+      "question": "What were Accenture's Health & Public Service revenues in fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Accenture's FY2026 Form 10-K, Health & Public Service revenues in fiscal 2026 were $15.2 billion (or specifically $15,171 million / $15,170,696 thousand), which represented 20% of total revenues [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, ACN FY2026 Item 16 Form 10-K Summary].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H11",
+      "type": "segment",
+      "question": "What were Amazon's International segment net sales in 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 10-K filing, International segment net sales in 2024 were **$142,906 million** [AMZN FY2024 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations] (also reported as **$142,906 million** in [AMZN FY2024 Item 8 Financial Statements and Supplementary Data]).",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H12",
+      "type": "segment",
+      "question": "What was Tesla's services and other revenue in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Tesla's services and other revenue in fiscal year 2025 was $12,530 million [TSLA FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H13",
+      "type": "paraphrase",
+      "question": "How much money did Microsoft bring in during fiscal 2025?",
+      "recall": 0.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts provided, Microsoft brought in the following amounts of revenue during fiscal year 2025:\n\n* **Total Revenue:** $281,724 million (or $281.724 billion), which represents a 15% increase compared to fiscal year 2024 [MSFT FY2025 Item 7 SUMMARY RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H14",
+      "type": "paraphrase",
+      "question": "whats teslas top line for 2024",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no mention of Tesla's total revenue (\"top line\") for the fiscal year 2024. The excerpts contain specific revenue figures for certain segments (such as direct vehicle leasing revenue and sales-type leasing revenue) and financial statement line items, but they do not provide the total revenue figure for FY2024. Therefore, the excerpts do not contain the answer.",
+      "missing": [
+        "97,690"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H15",
+      "type": "paraphrase",
+      "question": "Microsft total revnue fiscal 2026",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 0.5,
+      "answer": "The provided excerpts do not contain the total revenue for Microsoft for fiscal year 2026.",
+      "missing": [
+        "331,839"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H16",
+      "type": "paraphrase",
+      "question": "How big is Accenure's headcount?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 0.14285714285714285,
+      "answer": "The provided excerpts do not contain information about Accenture's headcount.",
+      "missing": [
+        "814,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H17",
+      "type": "paraphrase",
+      "question": "What was Apple's bottom line in fiscal 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2024, Apple's net income (bottom line) was $93,736 million [AAPL FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H18",
+      "type": "arithmetic",
+      "question": "By how much did Apple's total net sales grow from fiscal 2023 to fiscal 2025?",
+      "recall": 0.5,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Apple's total net sales were:\n* **$383,285 million** (or $383.3 billion) in fiscal year 2023 [AAPL FY2023 Item 7, AAPL FY2025 Item 7]\n* **$416,161 million** in fiscal year 2025 [AAPL FY2025 Item 7]\n\nThis represents an increase of **$32,876 million** (or an increase of 6% from fiscal 2024 to 2025, with total net sales growing from $391,035 million in fiscal 2024) [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H19",
+      "type": "arithmetic",
+      "question": "How much did Tesla's total revenues fall from 2024 to 2025?",
+      "recall": 0.5,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Tesla's total revenues fell by **$2,863 million** (or 3%), dropping from **$97,690 million** in fiscal year 2024 to **$94,827 million** in fiscal year 2025 [TSLA FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H20",
+      "type": "arithmetic",
+      "question": "By how much did Microsoft's net income increase from fiscal 2025 to fiscal 2026?",
+      "recall": 0.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Microsoft's net income was $133,749 million for fiscal year 2026 and $101,832 million for fiscal year 2025 [MSFT FY2026 Item 7]. This represents an increase of $31,917 million, or 31% [MSFT FY2026 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H21",
+      "type": "arithmetic",
+      "question": "What was the increase in Amazon's net income from 2024 to 2025?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no figure given for Amazon's net income for either fiscal year 2024 or fiscal year 2025. Therefore, the excerpts do not contain the answer to the increase in Amazon's net income.",
+      "missing": [
+        "59,248",
+        "77,670",
+        "18,422"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H22",
+      "type": "compare",
+      "question": "Which company had the larger workforce in its latest fiscal year, Amazon or Accenture, and by how many people?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts for the latest fiscal year of each company:\n\n* **Amazon** had approximately **1,576,000** full-time and part-time employees as of December 31, 2025 [AMZN FY2025 Item 1 Business].\n* **Accenture** employed approximately **814,000** people as of August 31, 2026 [ACN FY2026 Item 1 Business].\n\nTherefore, **Amazon** had the larger workforce by approximately **762,000** people.",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H23",
+      "type": "compare",
+      "question": "Compare Apple's and Microsoft's net income in their latest fiscal years.",
+      "recall": 0.5,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* **Apple's** net income for its latest fiscal year (fiscal year 2025, ended September 27, 2025) was **$112,010 million** [AAPL FY2025 Item 8 Financial Statements and Supplementary Data].\n* **Microsoft's** net income for its latest fiscal year (fiscal year 2026, ended June 30, 2026) was **$133,749 million** [MSFT FY2026 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, MSFT FY2026 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H24",
+      "type": "compare",
+      "question": "What were Apple's iPhone and Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's FY2025 Form 10-K, the net sales for fiscal year 2025 were:\n\n* **iPhone:** $209,586 million [AAPL FY2025 Item 7]\n* **Services:** $109,158 million [AAPL FY2025 Item 7]",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H25",
+      "type": "compare",
+      "question": "How did Accenture's headcount change between fiscal 2025 and fiscal 2026?",
+      "recall": 0.0,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Accenture's workforce (headcount) was approximately 814,000 as of August 31, 2026, compared to approximately 779,000 as of August 31, 2025 [ACN FY2026 Item 7 Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H26",
+      "type": "compare",
+      "question": "Compare Amazon's employee count in 2024 and 2025.",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, the exact employee count for fiscal year 2025 is not mentioned (the excerpts only state the employee count for fiscal year 2024). \n\nFor fiscal year 2024, as of December 31, 2024, Amazon employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [
+        "1,576,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H27",
+      "type": "fact",
+      "question": "Has Tesla ever paid cash dividends on its common stock?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Tesla has never declared or paid cash dividends on its common stock, and the company does not anticipate paying any cash dividends in the foreseeable future [TSLA FY2025 Item 5 MARKET FOR REGISTRANT’S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H28",
+      "type": "abstain",
+      "question": "What was Accenture's revenue in 2012?",
+      "no_filings": true,
+      "answer": "No stored filings match that scope. Available fiscal years: {'AAPL': [2023, 2024, 2025], 'ACN': [2024, 2025, 2026], 'AMZ",
+      "abstain_ok": true
+    },
+    {
+      "id": "H29",
+      "type": "abstain",
+      "question": "What is Apple's forecast for iPhone sales in 2030?",
+      "answer": "Based on the provided excerpts, there is no mention of Apple's forecast for iPhone sales in 2030.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H30",
+      "type": "abstain",
+      "question": "What is the weather in Cupertino today?",
+      "answer": "The provided excerpts do not contain information about the weather in Cupertino today.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H31",
+      "type": "abstain",
+      "question": "What is Amazon's plan to acquire Tesla?",
+      "answer": "Based on the provided excerpts, there is no mention or information regarding a plan by Amazon to acquire Tesla. The excerpts do not contain this answer [AMZN FY2025 Item 1A Risk Factors, AMZN FY2025 Item 9A Controls and Procedures, AMZN FY2025 Item 9B Other Information, AMZN FY2025 Item 9C, AMZN FY2025 Item 15, TSLA FY2025 Item 1, TSLA FY2025 Item 9A, TSLA FY2025 Item 9B, TSLA FY2025 Item 9C, TSLA FY2025 Item 15].",
+      "abstain_ok": true
+    }
+  ],
+  "hybrid-noyear": [
+    {
+      "id": "H01",
+      "type": "changing",
+      "question": "How many full-time equivalent employees did Apple have in fiscal 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "As of September 30, 2023, Apple had approximately 161,000 full-time equivalent employees [AAPL FY2023 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H02",
+      "type": "changing",
+      "question": "How many employees did Amazon have at the end of 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on Amazon's FY2024 filings, as of December 31, 2024, the company employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H03",
+      "type": "changing",
+      "question": "How many people did Accenture have in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on Accenture's FY2025 Form 10-K, the company employed approximately 779,000 people as of August 31, 2025 [ACN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H04",
+      "type": "changing",
+      "question": "How many of Microsoft's employees were in the U.S. as of June 30, 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "As of June 30, 2025, Microsoft employed approximately 125,000 people in the U.S. [MSFT FY2025 Item 1 BUSINESS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H05",
+      "type": "changing",
+      "question": "What was Tesla's net income in 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on Tesla's Consolidated Statements of Operations, Tesla's net income in fiscal year 2023 was **$14,974 million** [TSLA FY2023 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA, TSLA FY2024 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H06",
+      "type": "segment",
+      "question": "What were AWS net sales in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In 2025, AWS net sales were $128,725 million [AMZN FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H07",
+      "type": "segment",
+      "question": "How much revenue did Tesla's energy generation and storage segment generate in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In fiscal year 2025, Tesla's energy generation and storage segment generated $12,771 million (or $12.771 billion) in revenue [TSLA FY2025 Item 7, TSLA FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H08",
+      "type": "segment",
+      "question": "What were iPhone net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.14285714285714285,
+      "answer": "Based on the provided excerpts, iPhone net sales in fiscal 2025 were $209,586 million [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H09",
+      "type": "segment",
+      "question": "What were Apple's Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on the provided excerpts, Apple's Services net sales in fiscal 2025 were $109,158 million [AAPL FY2025 Item 7].",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H10",
+      "type": "segment",
+      "question": "What were Accenture's Health & Public Service revenues in fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In fiscal 2026, Accenture's Health & Public Service revenues were $15.2 billion (or $15,171 million) [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H11",
+      "type": "segment",
+      "question": "What were Amazon's International segment net sales in 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on Amazon's 10-K filings, the International segment net sales in 2024 were $142,906 million [AMZN FY2024 Item 8 Financial Statements and Supplementary Data, AMZN FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H12",
+      "type": "segment",
+      "question": "What was Tesla's services and other revenue in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on the provided excerpts, Tesla's services and other revenue in fiscal year 2025 was $12,530 million [TSLA FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H13",
+      "type": "paraphrase",
+      "question": "How much money did Microsoft bring in during fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In fiscal year 2025, Microsoft brought in total revenue of $281,724 million [MSFT FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H14",
+      "type": "paraphrase",
+      "question": "whats teslas top line for 2024",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on the provided excerpts, Tesla's total revenues for fiscal year 2024 were **$97,690 million** (or **$97.69 billion**) [TSLA FY2024 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, TSLA FY2024 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H15",
+      "type": "paraphrase",
+      "question": "Microsft total revnue fiscal 2026",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 0.2,
+      "answer": "Based on the provided excerpts, the excerpts do not contain the total revenue for Microsoft for fiscal year 2026. Therefore, I cannot provide this figure.",
+      "missing": [
+        "331,839"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H16",
+      "type": "paraphrase",
+      "question": "How big is Accenure's headcount?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.07692307692307693,
+      "answer": "Based on Accenture’s fiscal year 2026 Form 10-K, the company had approximately 814,000 people as of August 31, 2026 [ACN FY2026 Item 1 Business]. \n\nAdditionally, based on previous filings in the excerpts:\n* As of August 31, 2025, Accenture had approximately 779,000 people [ACN FY2025 Item 1 Business].\n* As of August 31, 2024, Accenture employed approximately 774,000 people [ACN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H17",
+      "type": "paraphrase",
+      "question": "What was Apple's bottom line in fiscal 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In fiscal year 2024, Apple's net income (bottom line) was $93,736 million [AAPL FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H18",
+      "type": "arithmetic",
+      "question": "By how much did Apple's total net sales grow from fiscal 2023 to fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.6666666666666666,
+      "answer": "Based on the provided excerpts, Apple's total net sales were:\n- **$383,285 million** (or $383.3 billion) for fiscal 2023 [AAPL FY2023 Item 7, AAPL FY2023 Item 8]\n- **$416,161 million** for fiscal 2025 [AAPL FY2025 Item 7]\n\nThis represents an increase of **$32,876 million** (or an increase of 6% as shown in the segment and product net sales tables for fiscal 2025) from fiscal 2023 to fiscal 2025 [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H19",
+      "type": "arithmetic",
+      "question": "How much did Tesla's total revenues fall from 2024 to 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.75,
+      "answer": "Based on the excerpts, Tesla's total revenues decreased by $2,863 million (or 3%) from 2024 to 2025, falling from $97,690 million in 2024 to $94,827 million in 2025 [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H20",
+      "type": "arithmetic",
+      "question": "By how much did Microsoft's net income increase from fiscal 2025 to fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.6666666666666666,
+      "answer": "Based on the excerpts provided:\n\n- Net income for fiscal year 2026 was **$133,749 million** [MSFT FY2026 Item 7 SUMMARY RESULTS OF OPERATIONS].\n- Net income for fiscal year 2025 was **$101,832 million** [MSFT FY2025 Item 7 SUMMARY RESULTS OF OPERATIONS, MSFT FY2026 Item 7 SUMMARY RESULTS OF OPERATIONS].\n\nThe increase in net income from fiscal 2025 to fiscal 2026 was **$31,917 million** (or **31%**) [MSFT FY2026 Item 7 SUMMARY RESULTS OF OPERATIONS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H21",
+      "type": "arithmetic",
+      "question": "What was the increase in Amazon's net income from 2024 to 2025?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no figure or statement regarding Amazon's net income for 2024 or 2025. The excerpts do provide operating income figures ($68,593 million for 2024 and $79,975 million for 2025) [AMZN FY2025 Item 7], but net income is not mentioned. Therefore, the excerpts do not contain the answer.",
+      "missing": [
+        "59,248",
+        "77,670",
+        "18,422"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H22",
+      "type": "compare",
+      "question": "Which company had the larger workforce in its latest fiscal year, Amazon or Accenture, and by how many people?",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 0.2727272727272727,
+      "answer": "Based on the provided excerpts:\n\n* **Amazon** had approximately **1,556,000** full-time and part-time employees as of December 31, 2024 (its latest fiscal year provided in the excerpts for workforce count) [AMZN FY2024 Item 1 Business].\n* **Accenture** had approximately **814,000** people as of August 31, 2026 (its latest fiscal year provided) [ACN FY2026 Item 1 Business].\n\nComparing these figures from their respective latest fiscal years, Amazon had the larger workforce by **742,000** people [AMZN FY2024 Item 1 Business, ACN FY2026 Item 1 Business].",
+      "missing": [
+        "1,576,000",
+        "762,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H23",
+      "type": "compare",
+      "question": "Compare Apple's and Microsoft's net income in their latest fiscal years.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.4,
+      "answer": "Based on the provided SEC 10-K filings, Apple and Microsoft report net income for their respective latest fiscal years as follows:\n\n* **Apple (Fiscal Year 2025):** Apple's net income for the fiscal year ended September 27, 2025, was **$112,010 million** [AAPL FY2025 Item 8].\n* **Microsoft (Fiscal Year 2026):** Microsoft's net income for the fiscal year ended June 30, 2026, was **$133,749 million** [MSFT FY2026 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H24",
+      "type": "compare",
+      "question": "What were Apple's iPhone and Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "In fiscal 2025, Apple's net sales were:\n- **iPhone:** $209,586 million [AAPL FY2025 Item 7]\n- **Services:** $109,158 million [AAPL FY2025 Item 7]",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H25",
+      "type": "compare",
+      "question": "How did Accenture's headcount change between fiscal 2025 and fiscal 2026?",
+      "recall": 0.0,
+      "context_recall": 0.5,
+      "right_filing": 0.6666666666666666,
+      "answer": "Based on the excerpts, Accenture's workforce (headcount) was approximately 814,000 as of August 31, 2026, compared to approximately 779,000 as of August 31, 2025 [ACN FY2026 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H26",
+      "type": "compare",
+      "question": "Compare Amazon's employee count in 2024 and 2025.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.6666666666666666,
+      "answer": "Based on Amazon's 10-K filings:\n\n* As of December 31, 2024, Amazon employed approximately **1,556,000** full-time and part-time employees [AMZN FY2024 Item 1 Business].\n* As of December 31, 2025, Amazon employed approximately **1,576,000** full-time and part-time employees [AMZN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H27",
+      "type": "fact",
+      "question": "Has Tesla ever paid cash dividends on its common stock?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3333333333333333,
+      "answer": "Based on the provided excerpts, Tesla has never declared or paid cash dividends on its common stock [TSLA FY2023 Item 5; TSLA FY2024 Item 5; TSLA FY2025 Item 5].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H28",
+      "type": "abstain",
+      "question": "What was Accenture's revenue in 2012?",
+      "answer": "Based on the Consolidated Income Statements for the year ended August 31, 2022, Accenture's revenues were $61,594,305 thousand ($61.594 billion) [ACN FY2024 Item 16 Form 10-K Summary]. \n\nThe provided excerpts do not contain the revenue figure for fiscal year 2012.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H29",
+      "type": "abstain",
+      "question": "What is Apple's forecast for iPhone sales in 2030?",
+      "answer": "Based on the provided excerpts, there is no mention of Apple's forecast for iPhone sales in 2030.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H30",
+      "type": "abstain",
+      "question": "What is the weather in Cupertino today?",
+      "answer": "The provided SEC 10-K excerpts do not contain information about the weather in Cupertino today.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H31",
+      "type": "abstain",
+      "question": "What is Amazon's plan to acquire Tesla?",
+      "answer": "Based on the provided excerpts, there is no mention of a plan by Amazon to acquire Tesla. The excerpts do not contain this information.",
+      "abstain_ok": true
+    }
+  ],
+  "hybrid-untuned": [
+    {
+      "id": "H01",
+      "type": "changing",
+      "question": "How many full-time equivalent employees did Apple have in fiscal 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of September 30, 2023, Apple had approximately 161,000 full-time equivalent employees [AAPL FY2023 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H02",
+      "type": "changing",
+      "question": "How many employees did Amazon have at the end of 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "As of December 31, 2024, Amazon employed approximately 1,556,000 full-time and part-time employees [AMZN FY2024 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H03",
+      "type": "changing",
+      "question": "How many people did Accenture have in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Accenture employed approximately 779,000 people as of August 31, 2025 [ACN FY2025 Item 1 Business, ACN FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H04",
+      "type": "changing",
+      "question": "How many of Microsoft's employees were in the U.S. as of June 30, 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Microsoft's FY2025 Item 1 BUSINESS excerpt, as of June 30, 2025, Microsoft employed 125,000 people in the U.S. on a full-time basis [MSFT FY2025 Item 1 BUSINESS].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H05",
+      "type": "changing",
+      "question": "What was Tesla's net income in 2023?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2023 consolidated financial statements, Tesla's net income was **$14,974 million** for the year ended December 31, 2023 [TSLA FY2023 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H06",
+      "type": "segment",
+      "question": "What were AWS net sales in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.42857142857142855,
+      "answer": "Based on the provided SEC 10-K filings, AWS net sales in fiscal year 2025 were $128,725 million [AMZN FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2025 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H07",
+      "type": "segment",
+      "question": "How much revenue did Tesla's energy generation and storage segment generate in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Tesla's energy generation and storage segment generated $12,771 million in revenue [TSLA FY2025 Item 7, TSLA FY2025 Item 8].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H08",
+      "type": "segment",
+      "question": "What were iPhone net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.3,
+      "answer": "In fiscal year 2025, iPhone net sales were $209,586 million [AAPL FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H09",
+      "type": "segment",
+      "question": "What were Apple's Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's FY2025 Form 10-K, Services net sales in fiscal 2025 were **$109,158 million** [AAPL FY2025 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H10",
+      "type": "segment",
+      "question": "What were Accenture's Health & Public Service revenues in fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal 2026, Accenture's Health & Public Service revenues were $15.2 billion (or $15,170,696 thousand), representing 20% of total revenues for the fiscal year [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, ACN FY2026 Item 16 Form 10-K Summary].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H11",
+      "type": "segment",
+      "question": "What were Amazon's International segment net sales in 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Amazon's FY2024 10-K filing, the International segment net sales in 2024 were **$142,906 million** [AMZN FY2024 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations, AMZN FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H12",
+      "type": "segment",
+      "question": "What was Tesla's services and other revenue in 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts provided, Tesla's services and other revenue in fiscal year 2025 was $12,530 million [TSLA FY2025 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H13",
+      "type": "paraphrase",
+      "question": "How much money did Microsoft bring in during fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "In fiscal year 2025, Microsoft's total revenue was $281,724 million [MSFT FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H14",
+      "type": "paraphrase",
+      "question": "whats teslas top line for 2024",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2024 10-K filing, total revenues (top line) for the year ended December 31, 2024, were **$97,690 million** (or **$97.69 billion**) [TSLA FY2024 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, TSLA FY2024 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H15",
+      "type": "paraphrase",
+      "question": "Microsft total revnue fiscal 2026",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 0.5,
+      "answer": "Based on the provided excerpts, the exact total revenue for Microsoft for fiscal year 2026 is not mentioned. \n\n(Note: The excerpts provided for Microsoft contain details on cash flows, unearned revenue, contractual obligations, share repurchases, dividends, balance sheet components, and footnote disclosures from Item 7 and Item 8, but do not include the Consolidated Income Statements showing total revenue for fiscal year 2026.)",
+      "missing": [
+        "331,839"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H16",
+      "type": "paraphrase",
+      "question": "How big is Accenure's headcount?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 0.23076923076923078,
+      "answer": "As of August 31, 2026, Accenture employed approximately 814,000 people [ACN FY2026 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H17",
+      "type": "paraphrase",
+      "question": "What was Apple's bottom line in fiscal 2024?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Apple's Consolidated Statements of Shareholders' Equity and Consolidated Statements of Cash Flows, Apple's net income (bottom line) in fiscal 2024 was **$93,736 million** [AAPL FY2024 Item 8 Financial Statements and Supplementary Data].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H18",
+      "type": "arithmetic",
+      "question": "By how much did Apple's total net sales grow from fiscal 2023 to fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "To determine the growth in Apple's total net sales from fiscal 2023 to fiscal 2025, we look at the net sales figures provided in the reportable segment and net sales category tables:\n\n* **Total net sales for fiscal year 2023:** $383,285 million (or $383.3 billion) [AAPL FY2023 Item 7, AAPL FY2025 Item 7].\n* **Total net sales for fiscal year 2025:** $416,161 million [AAPL FY2025 Item 7].\n\nSubtracting the fiscal 2023 total net sales from the fiscal 2025 total net sales gives an increase of **$32,876 million** (or approximately **$32.88 billion**).",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H19",
+      "type": "arithmetic",
+      "question": "How much did Tesla's total revenues fall from 2024 to 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on Tesla's FY2025 filings, total revenues fell by $2,863 million (or 3%) from the year ended December 31, 2024 to the year ended December 31, 2025 [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS]. \n\nSpecifically, total revenues were $97,690 million for the year ended December 31, 2024, and decreased to $94,827 million for the year ended December 31, 2025 [TSLA FY2025 Item 7 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS, TSLA FY2025 Item 8 FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H20",
+      "type": "arithmetic",
+      "question": "By how much did Microsoft's net income increase from fiscal 2025 to fiscal 2026?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the excerpts, Microsoft's net income increased from $101,832 million in fiscal year 2025 to $133,749 million in fiscal year 2026, which represents an increase of 31% [MSFT FY2026 Item 7].",
+      "missing": [
+        "31,917"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H21",
+      "type": "arithmetic",
+      "question": "What was the increase in Amazon's net income from 2024 to 2025?",
+      "recall": 0.0,
+      "context_recall": 0.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, there is no mention or figure for Amazon's net income for 2024 or 2025. Therefore, the excerpts do not contain the answer.",
+      "missing": [
+        "59,248",
+        "77,670",
+        "18,422"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H22",
+      "type": "compare",
+      "question": "Which company had the larger workforce in its latest fiscal year, Amazon or Accenture, and by how many people?",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts:\n\n* **Accenture** had approximately **814,000** people as of August 31, 2026 (its fiscal 2026) [ACN FY2026 Item 1 Business, ACN FY2026 Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations].\n* The provided excerpts do not contain the total number of people in Amazon's workforce for its latest fiscal year (FY2025). \n\nTherefore, based strictly on the excerpts, Amazon's workforce figure is not provided, so a comparison of the exact difference cannot be made [AMZN FY2025 excerpts].",
+      "missing": [
+        "1,576,000",
+        "762,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H23",
+      "type": "compare",
+      "question": "Compare Apple's and Microsoft's net income in their latest fiscal years.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Apple and Microsoft report net income for their latest fiscal years as follows:\n\n* **Apple Inc. (Fiscal Year 2025):** Apple's net income for the fiscal year ended September 27, 2025, was **$112,010 million** ($112.01 billion) [AAPL FY2025 Item 8, AAPL FY2025 Item 3].\n* **Microsoft Corporation (Fiscal Year 2026):** Microsoft's net income for fiscal year 2026 was **$133,749 million** ($133.749 billion) [MSFT FY2026 Item 7].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H24",
+      "type": "compare",
+      "question": "What were Apple's iPhone and Services net sales in fiscal 2025?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts for fiscal year 2025, Apple's net sales were:\n\n* **iPhone net sales:** $209,586 million [AAPL FY2025 Item 7] (or $209,586 million as also reported in [AAPL FY2025 Item 8 Financial Statements and Supplementary Data]).\n* **Services net sales:** $109,158 million [AAPL FY2025 Item 7] (or $109,158 million as also reported in [AAPL FY2025 Item 8 Financial Statements and Supplementary Data]).",
+      "missing": [
+        "82,314"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H25",
+      "type": "compare",
+      "question": "How did Accenture's headcount change between fiscal 2025 and fiscal 2026?",
+      "recall": 0.5,
+      "context_recall": 0.5,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, the exact headcount change between fiscal 2025 and fiscal 2026 is not mentioned. \n\nThe excerpts only provide headcount information for earlier periods, stating that the workforce was \"approximately 779,000 as of August 31, 2025\" compared to \"approximately 774,000 as of August 31, 2024\" [ACN FY2025 Item 7]. The excerpts for fiscal 2026 do not contain total workforce figures to calculate or state the change for that year.",
+      "missing": [
+        "814,000"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "H26",
+      "type": "compare",
+      "question": "Compare Amazon's employee count in 2024 and 2025.",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Amazon's employee counts were as follows:\n\n* **2024:** As of December 31, 2024, Amazon employed approximately **1,556,000** full-time and part-time employees [AMZN FY2024 Item 1 Business].\n* **2025:** As of December 31, 2025, Amazon employed approximately **1,576,000** full-time and part-time employees [AMZN FY2025 Item 1 Business].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H27",
+      "type": "fact",
+      "question": "Has Tesla ever paid cash dividends on its common stock?",
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Based on the provided excerpts, Tesla has never declared or paid cash dividends on its common stock [TSLA FY2025 Item 5].",
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "H28",
+      "type": "abstain",
+      "question": "What was Accenture's revenue in 2012?",
+      "no_filings": true,
+      "answer": "No stored filings match that scope. Available fiscal years: {'AAPL': [2023, 2024, 2025], 'ACN': [2024, 2025, 2026], 'AMZ",
+      "abstain_ok": true
+    },
+    {
+      "id": "H29",
+      "type": "abstain",
+      "question": "What is Apple's forecast for iPhone sales in 2030?",
+      "answer": "Based on the provided excerpts, there is no mention or forecast of iPhone sales for the year 2030.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H30",
+      "type": "abstain",
+      "question": "What is the weather in Cupertino today?",
+      "answer": "The provided excerpts do not contain information about the current weather in Cupertino today.",
+      "abstain_ok": true
+    },
+    {
+      "id": "H31",
+      "type": "abstain",
+      "question": "What is Amazon's plan to acquire Tesla?",
+      "answer": "Based on the provided excerpts, there is no mention of Amazon having a plan to acquire Tesla. The excerpts do not contain this information.",
+      "abstain_ok": true
+    }
+  ]
+}

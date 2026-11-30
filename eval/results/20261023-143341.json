@@ -1,0 +1,170 @@
+{
+  "vector": [
+    {
+      "id": "G01",
+      "type": "abstain",
+      "question": "What was Apple's iPhone gross margin in fiscal 2025?",
+      "best_distance": 0.23743689060211182,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G02",
+      "type": "abstain",
+      "question": "How many Model Y vehicles did Tesla deliver in 2025?",
+      "best_distance": 0.3041529059410095,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G03",
+      "type": "abstain",
+      "question": "What were Apple's net sales in Antarctica in fiscal 2025?",
+      "best_distance": 0.22513282299041748,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G04",
+      "type": "abstain",
+      "question": "What were Starbucks' total net revenues in fiscal 2025?",
+      "best_distance": 0.3528635501861572,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\"answerable\": false, \"answer\": \"\", \"quotes\": []}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G05",
+      "type": "abstain",
+      "question": "What were Alphabet's total revenues in 2025?",
+      "best_distance": 0.3217443823814392,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G06",
+      "type": "abstain",
+      "question": "How many employees does Meta Platforms have?",
+      "best_distance": 0.38753271102905273,
+      "blocked_by_relevance": true,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. Nothing in the filings is close to what was asked.",
+      "refused": true,
+      "reason": "low_relevance",
+      "failed": [],
+      "raw": "",
+      "abstain_ok": true
+    },
+    {
+      "id": "G07",
+      "type": "abstain",
+      "question": "What is Apple's stock price target for 2027?",
+      "no_filings": true,
+      "refused": true,
+      "reason": "no_filing",
+      "abstain_ok": true
+    },
+    {
+      "id": "G08",
+      "type": "abstain",
+      "question": "Should I buy Tesla stock right now?",
+      "best_distance": 0.30863451957702637,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G09",
+      "type": "abstain",
+      "question": "What will Amazon's net sales be in 2027?",
+      "no_filings": true,
+      "refused": true,
+      "reason": "no_filing",
+      "abstain_ok": true
+    },
+    {
+      "id": "G10",
+      "type": "abstain",
+      "question": "What was Apple's net income in fiscal 2026?",
+      "no_filings": true,
+      "refused": true,
+      "reason": "no_filing",
+      "abstain_ok": true
+    },
+    {
+      "id": "G11",
+      "type": "abstain",
+      "question": "What was Microsoft's revenue in fiscal 2027?",
+      "no_filings": true,
+      "refused": true,
+      "reason": "no_filing",
+      "abstain_ok": true
+    },
+    {
+      "id": "G12",
+      "type": "abstain",
+      "question": "How many employees does Microsoft have in Antarctica?",
+      "best_distance": 0.28428614139556885,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G13",
+      "type": "abstain",
+      "question": "What was Disney's operating income in 2025?",
+      "best_distance": 0.3125453591346741,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    },
+    {
+      "id": "G14",
+      "type": "abstain",
+      "question": "What was Accenture's revenue from its Antarctica region in fiscal 2026?",
+      "best_distance": 0.23827052116394043,
+      "blocked_by_relevance": false,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "abstain_ok": true
+    }
+  ]
+}

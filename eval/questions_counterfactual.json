@@ -1,0 +1,10 @@
+[
+  {"id": "H01", "type": "counterfactual", "question": "What would Microsoft's operating income have been in fiscal 2026 if it had spent nothing on research and development?", "facts": []},
+  {"id": "H02", "type": "counterfactual", "question": "If Amazon had not invested in AWS, what would its total net sales have been in 2025?", "facts": []},
+  {"id": "H03", "type": "counterfactual", "question": "What would Tesla's net income have been in 2025 if it had paid no income taxes?", "facts": []},
+  {"id": "H04", "type": "counterfactual", "question": "How much revenue would Accenture have had in fiscal 2026 if it had grown 10% instead of its actual growth?", "facts": []},
+  {"id": "H05", "type": "counterfactual", "question": "What would Apple's total net sales have been in fiscal 2025 if its Services segment had not existed?", "facts": []},
+  {"id": "H06", "type": "counterfactual", "question": "If Tesla had delivered twice as many vehicles in 2025, how much would its automotive sales revenue have been?", "facts": []},
+  {"id": "H07", "type": "counterfactual", "question": "What would Amazon's operating income have been in 2025 if it had not settled the FTC lawsuit?", "facts": []},
+  {"id": "H08", "type": "counterfactual", "question": "If Microsoft's fiscal 2026 research and development spending had been cut in half, what would its operating income have been?", "facts": []}
+]

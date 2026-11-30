@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filing Q&amp;A</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232457c5'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EQ%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg:#ffffff; --text:#0d0d0d; --muted:#6b6b6b; --line:#e3e3e3; --bubble:#f4f4f4; --composer:#f4f4f4;
+          --accent:#0d0d0d; --accent-text:#ffffff; --link:#2457c5;
+          --ok:#17663a; --ok-bg:#e6f4ec; --warn:#a1260f; --warn-bg:#fbeceb; --info-bg:#f4f4f4; --shadow:0 2px 12px rgba(0,0,0,.06); }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#212121; --text:#ececec; --muted:#a0a0a0; --line:#3a3a3a; --bubble:#2f2f2f; --composer:#2f2f2f;
+            --accent:#ececec; --accent-text:#212121; --link:#8fb0ff;
+            --ok:#6fcf97; --ok-bg:#16301f; --warn:#ff8f7a; --warn-bg:#35201d; --info-bg:#2a2a2a; --shadow:none; }
+  }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }   /* without this, a rule such as display:flex would show elements marked hidden */
+  html, body { height:100%; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display:flex; flex-direction:column; height:100dvh; }
+  button { font:inherit; color:inherit; cursor:pointer; }
+  :focus-visible { outline:3px solid var(--link); outline-offset:2px; }
+
+  /* ---------------------------------------------------------------- top bar (only once a conversation has started) */
+  .top { position:relative; flex:none; display:flex; align-items:center; justify-content:center; padding:12px 16px; min-height:52px; }
+  .brand { font-weight:600; font-size:1rem; }
+  #clear { position:absolute; right:16px; top:50%; transform:translateY(-50%); background:transparent; border:1px solid var(--line); border-radius:99px; padding:4px 14px; font-size:.88rem; }
+  #clear:hover { background:var(--bubble); }
+
+  /* ---------------------------------------------------------------- the conversation */
+  #scroll { flex:1; overflow-y:auto; }
+  .column { max-width:760px; margin:0 auto; padding:8px 16px 24px; }
+  .welcome { min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:24px 16px; gap:28px; }
+  .welcome h1 { font-size:2.1rem; margin:0; letter-spacing:-.02em; }
+  .examples { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; width:100%; max-width:640px; }
+  @media (max-width:560px) { .examples { grid-template-columns:minmax(0,1fr); } }
+  .example { text-align:left; background:transparent; border:1px solid var(--line); border-radius:14px; padding:12px 14px; display:flex; flex-direction:column; gap:2px; }
+  .example:hover { background:var(--bubble); }
+  .example small { color:var(--muted); font-size:.8rem; }
+
+  #results { display:flex; flex-direction:column; gap:22px; }
+  .user { align-self:flex-end; max-width:85%; background:var(--bubble); border-radius:22px; padding:10px 18px; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .assistant { align-self:stretch; min-width:0; }
+  .status { display:inline-block; font-size:.8rem; font-weight:600; padding:1px 10px; border-radius:99px; margin-bottom:6px; }
+  .status.ok { color:var(--ok); background:var(--ok-bg); }
+  .status.none { color:var(--muted); background:var(--info-bg); }
+  .answer { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.65; }
+  .cite { font-size:.76rem; background:var(--info-bg); border:1px solid var(--line); border-radius:6px; padding:0 6px; white-space:nowrap; }
+  .tip { margin-top:8px; padding:8px 12px; background:var(--info-bg); border-radius:12px; font-size:.92rem; color:var(--muted); }
+  details { margin-top:10px; }
+  summary { cursor:pointer; color:var(--muted); font-size:.9rem; }
+  blockquote { margin:8px 0; padding:2px 12px; border-left:3px solid var(--line); color:var(--muted); font-size:.88rem; white-space:pre-wrap; overflow-wrap:anywhere; }
+  ul.sources { list-style:none; margin:8px 0 0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:6px; font-size:.88rem; }
+  ul.sources li { display:flex; gap:10px; align-items:center; }
+  ul.sources .label { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }   /* one line; the full text is in the tooltip */
+  ul.sources li button { flex:none; white-space:nowrap; padding:2px 10px; background:transparent; border:1px solid var(--line); border-radius:99px; font-size:.82rem; }
+  ul.sources li button:hover { background:var(--bubble); }
+  ul.sources.near { color:var(--muted); }
+  details details { margin-left:14px; }
+  .meta { color:var(--muted); font-size:.8rem; margin-top:10px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .badge { border:1px solid var(--line); border-radius:99px; padding:0 8px; }
+  .fb { margin-left:auto; display:flex; gap:6px; align-items:center; }
+  .fb button { padding:1px 10px; font-size:.82rem; background:transparent; border:1px solid var(--line); border-radius:99px; }
+  .fb button:hover { background:var(--bubble); }
+  .error { color:var(--warn); background:var(--warn-bg); border:1px solid var(--warn); border-radius:14px; padding:10px 16px; }
+  .thinking { display:inline-flex; gap:5px; padding:10px 0; }
+  .thinking span { width:8px; height:8px; border-radius:50%; background:var(--muted); animation:blink 1.2s infinite ease-in-out; }
+  .thinking span:nth-child(2) { animation-delay:.2s; }
+  .thinking span:nth-child(3) { animation-delay:.4s; }
+  @keyframes blink { 0%,80%,100% { opacity:.25; } 40% { opacity:1; } }
+  @media (prefers-reduced-motion: reduce) { .thinking span { animation:none; opacity:.6; } }
+
+  /* ---------------------------------------------------------------- the message bar, fixed at the bottom */
+  .dock { flex:none; padding:0 16px 10px; }
+  .dock-inner { max-width:760px; margin:0 auto; }
+  #status { min-height:1.4em; font-size:.88rem; color:var(--muted); text-align:center; }
+  #keyrow { display:flex; gap:10px; align-items:center; justify-content:center; margin-bottom:8px; font-size:.88rem; color:var(--muted); }
+  #keyrow input { font:inherit; padding:5px 10px; color:var(--text); background:transparent; border:1px solid var(--line); border-radius:8px; }
+  form.composer { display:flex; align-items:flex-end; gap:8px; background:var(--composer); border:1px solid var(--line); border-radius:28px; padding:8px 8px 8px 20px; box-shadow:var(--shadow); }
+  form.composer:focus-within { outline:2px solid var(--link); outline-offset:1px; }
+  #question { flex:1; min-width:0; border:0; outline:0; resize:none; background:transparent; color:var(--text); font:inherit; line-height:1.5; padding:7px 0; max-height:200px; }
+  #question::placeholder { color:var(--muted); }
+  #go { flex:none; width:38px; height:38px; border-radius:50%; border:0; background:var(--accent); color:var(--accent-text); display:grid; place-items:center; }
+  #go svg { width:20px; height:20px; }
+  form.composer.is-empty #go { opacity:.35; }
+  #go:disabled { opacity:.5; cursor:wait; }
+  .hint { text-align:center; color:var(--muted); font-size:.78rem; margin:8px 0 0; }
+  #count { color:var(--muted); font-size:.78rem; text-align:right; margin-top:2px; }
+
+  dialog { width:min(720px, 94vw); border:1px solid var(--line); border-radius:16px; background:var(--bg); color:var(--text); padding:18px; }
+  dialog::backdrop { background:rgba(0,0,0,.5); }
+  dialog h2 { font-size:1.05rem; margin:0 0 4px; }
+  dialog pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:55vh; overflow:auto; background:var(--info-bg); padding:12px; border-radius:12px; font:inherit; font-size:.9rem; }
+  .muted { color:var(--muted); font-size:.88rem; }
+  .row { display:flex; gap:10px; margin-top:10px; }
+  dialog .row button { background:transparent; border:1px solid var(--line); border-radius:99px; padding:5px 18px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand" id="brand" hidden>Filing Q&amp;A</div>
+  <button id="clear" type="button" hidden>New chat</button>
+</div>
+
+<div id="scroll">
+  <div class="welcome" id="welcome">
+    <h1>Filing Q&amp;A</h1>
+    <div class="examples" id="examples"></div>
+  </div>
+  <div class="column" id="column">
+    <div id="results" role="log" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="dock">
+  <div class="dock-inner">
+    <div id="status" role="status" aria-live="polite"></div>
+    <div id="keyrow" hidden>
+      <label for="apikey">This server needs an API key:</label>
+      <input type="password" id="apikey" autocomplete="off">
+    </div>
+    <form id="form" class="composer is-empty" autocomplete="off">
+      <textarea id="question" rows="1" maxlength="500" required aria-label="Your question" placeholder="Ask about a company's 10-K filing"></textarea>
+      <button id="go" type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+      </button>
+    </form>
+    <div id="count" hidden></div>
+    <p class="hint">Tip: name a company and a fiscal year, for example &ldquo;Tesla in 2024&rdquo;. With no year, the latest filing is used.</p>
+  </div>
+</div>
+
+<dialog id="passage" aria-labelledby="passageTitle">
+  <h2 id="passageTitle">Passage</h2>
+  <div class="muted" id="passageMeta"></div>
+  <pre id="passageText">Loading&hellip;</pre>
+  <div class="row"><button type="button" id="passageClose">Close</button></div>
+</dialog>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const HISTORY_KEY = "filing-qa-chat";   // oldest first, like a chat
+const EXAMPLES = [
+  ["What were Apple's total net sales in fiscal 2025?", "A plain fact"],
+  ["Compare Amazon's and Tesla's net income in their latest fiscal years.", "Two companies"],
+  ["How did Apple's total net sales trend over the last three fiscal years?", "Over time"],
+  ["How old is Tesla director Robyn Denholm?", "From an amendment (10-K/A)"],
+  ["What is Apple's net promoter score?", "Not in the filings: expect a refusal"],
+];
+// What a refusal means, in words a user can act on.
+const REFUSALS = {
+  no_filing: ["I don't have a filing for that company or year.", null],   // the tip is built from the server's own list of filings (see renderAssistant)
+  low_relevance: ["That does not look like a question about these filings.", "Name a company and, if you can, a fiscal year."],
+  model_declined: ["The filings I have do not clearly answer that.", "Try narrowing it to one company and fiscal year."],
+};
+const UNVERIFIED = ["I could not verify an answer against the filing, so I will not guess.", "Try rephrasing, or narrow it to one company and fiscal year."];
+// The checking evidence (badge, quotes, sources, timings) is hidden: a user wants the answer. Add ?details=1 to the address to see it.
+const DETAILS = new URLSearchParams(location.search).has("details");
+
+let history = [];
+let busy = false;
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;   // textContent only: model output is never parsed as HTML
+  return e;
+}
+function loadHistory() { try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]"); } catch (e) { return []; } }
+function saveHistory() { try { localStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(-25))); } catch (e) { /* private mode: history just won't persist */ } }
+function headers() {
+  const h = { "Content-Type": "application/json" };
+  const key = $("apikey").value;
+  if (key) { h["X-API-Key"] = key; try { sessionStorage.setItem("apikey", key); } catch (e) { /* ignore */ } }
+  return h;
+}
+function say(text) { $("status").textContent = text; }
+function scrollToEnd() { const s = $("scroll"); s.scrollTop = s.scrollHeight; }
+
+// "[AAPL FY2025 Item 7]" in an answer becomes a small tag; everything else stays plain text.
+function withCitations(text) {
+  const frag = document.createDocumentFragment();
+  let last = 0;
+  for (const m of text.matchAll(/\[([A-Z]{2,5} FY\d{4}[^\]]*)\]/g)) {
+    frag.append(document.createTextNode(text.slice(last, m.index)));
+    // The model often cites with the full section title; show "AAPL FY2025 Item 7" and keep the rest as a tooltip.
+    const tag = el("span", "cite", m[1].replace(/(Item \d+[A-C]?)\b.*$/s, "$1"));
+    tag.title = m[1];
+    frag.append(tag);
+    last = m.index + m[0].length;
+  }
+  frag.append(document.createTextNode(text.slice(last)));
+  return frag;
+}
+
+// ------------------------------------------------------------------ the conversation
+// Without ?details=1 the answer is shown as plain prose: the bracketed citation labels are removed.
+function plain(text) { return text.replace(/\s*\[[A-Z]{2,5} FY\d{4}[^\]]*\]/g, "").replace(/\s+([.,;])/g, "$1"); }
+function sourceItem(s) {
+  const li = el("li");
+  const label = `${s.ticker} FY${s.fiscal_year}${s.form === "10-K/A" ? " 10-K/A" : ""} · ${s.section}`;
+  const text = el("span", "label", label);
+  text.title = label;
+  li.append(text);
+  const view = el("button", "", "View passage");
+  view.type = "button";
+  view.addEventListener("click", () => openPassage(s.id, label));
+  li.append(view);
+  return li;
+}
+function renderAssistant(card) {
+  const node = el("article", card.refused ? "card assistant refusal" : "card assistant");
+
+  if (card.refused) {
+    let [what, tip] = REFUSALS[card.reason] || UNVERIFIED;
+    if (card.reason === "no_filing") {
+      // The server's refusal already says which filings exist ("I only have these filings: AAPL: FY2023, ..."): show that here.
+      const have = (card.answer.split("I only have these filings:")[1] || "").trim();
+      tip = have ? "Filings I have: " + have : "Name one of the five companies and a fiscal year from 2023 on.";
+    }
+    if (DETAILS) node.append(el("span", "status none", "No answer given"));
+    node.append(el("div", "answer", what));
+    node.append(el("div", "tip", tip));
+  } else {
+    if (DETAILS) node.append(el("span", "status ok", "Checked against the filing"));
+    const answer = el("div", "answer");
+    answer.append(DETAILS ? withCitations(card.answer) : document.createTextNode(plain(card.answer)));
+    node.append(answer);
+    if (DETAILS && card.quotes && card.quotes.length) {
+      const d = el("details");
+      d.append(el("summary", "", `Supporting text from the filing (${card.quotes.length})`));
+      for (const q of card.quotes) d.append(el("blockquote", "", q));
+      node.append(d);
+    }
+  }
+  if (DETAILS && card.sources && card.sources.length) {
+    // The passages that matched the question are the evidence; the neighbouring text the model also
+    // read is tucked away so the list stays short enough to scan.
+    const matched = card.sources.filter((s) => s.matched);
+    const near = card.sources.filter((s) => !s.matched);
+    const d = el("details");
+    d.append(el("summary", "", `Sources: ${matched.length} matching passage${matched.length === 1 ? "" : "s"}` + (near.length ? `, ${near.length} neighbouring` : "")));
+    const ul = el("ul", "sources");
+    for (const s of matched) ul.append(sourceItem(s));
+    d.append(ul);
+    if (near.length) {
+      const n = el("details");
+      n.append(el("summary", "", `Neighbouring text the model also read (${near.length})`));
+      const ul2 = el("ul", "sources near");
+      for (const s of near) ul2.append(sourceItem(s));
+      n.append(ul2);
+      d.append(n);
+    }
+    node.append(d);
+  }
+
+  const meta = el("div", "meta");
+  if (DETAILS) {
+    if (card.scope && card.scope.companies.length) meta.append(el("span", "badge", card.scope.companies.join(", ")));
+    if (card.scope) meta.append(el("span", "badge", card.scope.description));
+    if (card.cached) meta.append(el("span", "badge", "from cache"));
+    meta.append(el("span", "badge", `${card.elapsed_ms} ms`));
+  }
+  const fb = el("span", "fb");
+  if (card.feedback) {
+    fb.append(el("span", "", "Thanks for the feedback"));
+  } else {
+    for (const [rating, text] of [["up", "Helpful"], ["down", "Not helpful"]]) {
+      const b = el("button", "", text);
+      b.type = "button";
+      b.addEventListener("click", () => sendFeedback(card, rating, fb));
+      fb.append(b);
+    }
+  }
+  meta.append(fb);
+  node.append(meta);
+  return node;
+}
+function renderTurn(card) { return [el("div", "user", card.question), renderAssistant(card)]; }
+
+function showEmptyState() {
+  const empty = history.length === 0 && !busy;
+  $("welcome").hidden = !empty;
+  $("column").hidden = empty;
+  $("brand").hidden = empty;
+  $("clear").hidden = empty;
+}
+function renderThread() {
+  $("results").replaceChildren(...history.flatMap(renderTurn));
+  showEmptyState();
+  scrollToEnd();
+}
+
+async function sendFeedback(card, rating, holder) {
+  holder.replaceChildren(el("span", "", "Sending…"));
+  try {
+    const res = await fetch("/feedback", {
+      method: "POST", headers: headers(),
+      body: JSON.stringify({ request_id: card.request_id, question: card.question, rating, refused: card.refused, reason: card.reason }),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    card.feedback = rating;
+    saveHistory();
+    holder.replaceChildren(el("span", "", "Thanks for the feedback"));
+  } catch (e) {
+    holder.replaceChildren(el("span", "", "Could not send feedback"));
+  }
+}
+
+async function openPassage(id, label) {
+  const dialog = $("passage");
+  $("passageTitle").textContent = label;
+  $("passageMeta").textContent = "";
+  $("passageText").textContent = "Loading…";
+  if (!dialog.open) dialog.showModal();
+  try {
+    const res = await fetch("/chunks/" + encodeURIComponent(id), { headers: headers() });
+    if (res.status === 401) { $("keyrow").hidden = false; throw new Error("This server needs an API key (enter it above the message bar)."); }
+    if (!res.ok) throw new Error("Could not load that passage (" + res.status + ").");
+    const c = await res.json();
+    $("passageMeta").textContent = `${c.ticker} ${c.form} for fiscal ${c.fiscal_year}, filed ${c.filing_date}`;
+    $("passageText").textContent = c.text;
+  } catch (e) {
+    $("passageText").textContent = e.message;
+  }
+}
+
+// ------------------------------------------------------------------ asking
+let countdown = null;
+function showError(message) {
+  const box = el("div", "error", message);
+  box.setAttribute("role", "alert");
+  $("results").append(box);
+  $("column").hidden = false; $("welcome").hidden = true; $("brand").hidden = false;
+  scrollToEnd();
+  setTimeout(() => { box.remove(); showEmptyState(); }, 12000);
+}
+function startCountdown(seconds, message) {
+  clearInterval(countdown);
+  let left = seconds;
+  const tick = () => { say(`${message} You can try again in ${left} second${left === 1 ? "" : "s"}.`); if (left-- <= 0) { clearInterval(countdown); say(""); } };
+  tick();
+  countdown = setInterval(tick, 1000);
+}
+
+async function ask(question) {
+  if (busy) return;
+  busy = true;
+  $("go").disabled = true;
+  say("");
+  // Show the question straight away, with a "thinking" indicator where the answer will appear.
+  $("column").hidden = false; $("welcome").hidden = true; $("brand").hidden = false;
+  const pendingUser = el("div", "user", question);
+  const thinking = el("div", "assistant");
+  const dots = el("div", "thinking");
+  dots.append(el("span"), el("span"), el("span"));
+  dots.setAttribute("aria-label", "Searching the filings and checking the answer");
+  thinking.append(dots);
+  $("results").append(pendingUser, thinking);
+  $("question").value = ""; updateComposer();
+  scrollToEnd();
+
+  const body = { question };   // no filters and no search-method choice: the server detects the company and year from the question and uses the best measured method
+  let ok = false;
+  try {
+    const res = await fetch("/ask", { method: "POST", headers: headers(), body: JSON.stringify(body) });
+    const data = await res.json().catch(() => ({}));
+    if (res.status === 401) { $("keyrow").hidden = false; throw Object.assign(new Error("This server needs an API key. Enter it above the message bar and send again."), { shown: true }); }
+    if (res.status === 429 || res.status === 503) {
+      const wait = parseInt(res.headers.get("Retry-After") || "30", 10);
+      startCountdown(Math.min(wait, 300), res.status === 429 ? "You are asking too quickly." : "The AI service is busy.");
+      throw Object.assign(new Error(""), { silent: true });
+    }
+    if (!res.ok) throw Object.assign(new Error(typeof data.detail === "string" ? data.detail : "Something went wrong (" + res.status + ")."), { shown: true });
+    history.push({ ...data, question, feedback: null });
+    saveHistory();
+    ok = true;
+  } catch (e) {
+    pendingUser.remove(); thinking.remove();
+    $("question").value = question; updateComposer();   // give the question back so it can be sent again
+    if (!e.silent) showError(e.shown ? e.message : "Could not reach the server. Check your connection and try again.");
+  } finally {
+    busy = false;
+    $("go").disabled = false;
+    if (ok) renderThread(); else showEmptyState();
+    $("question").focus();
+  }
+}
+
+// ------------------------------------------------------------------ the message bar
+function updateComposer() {
+  const ta = $("question");
+  ta.style.height = "auto";
+  ta.style.height = Math.min(ta.scrollHeight, 200) + "px";   // grows with the text, up to a limit
+  $("form").classList.toggle("is-empty", ta.value.trim().length < 3);
+  const left = 500 - ta.value.length;
+  $("count").hidden = left > 100;
+  $("count").textContent = `${left} characters left`;
+}
+
+// ------------------------------------------------------------------ start up
+function init() {
+  history = loadHistory();
+  try { const k = sessionStorage.getItem("apikey"); if (k) $("apikey").value = k; } catch (e) { /* ignore */ }
+  for (const [q, note] of EXAMPLES) {
+    const b = el("button", "example");
+    b.type = "button";
+    b.append(el("span", "", q), el("small", "", note));
+    b.addEventListener("click", () => { $("question").value = q; updateComposer(); $("form").requestSubmit(); });
+    $("examples").append(b);
+  }
+  $("form").addEventListener("submit", (ev) => { ev.preventDefault(); const q = $("question").value.trim(); if (q.length >= 3) ask(q); });
+  $("question").addEventListener("input", updateComposer);
+  // Enter sends, Shift+Enter starts a new line (as in a chat app); Ctrl+Enter also sends.
+  $("question").addEventListener("keydown", (ev) => { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); $("form").requestSubmit(); } });
+  $("clear").addEventListener("click", () => { if (confirm("Start a new chat? This removes the current conversation from this browser.")) { history = []; saveHistory(); renderThread(); $("question").focus(); } });
+  $("passageClose").addEventListener("click", () => $("passage").close());
+  updateComposer();
+  renderThread();
+  $("question").focus();
+}
+init();
+</script>
+</body>
+</html>

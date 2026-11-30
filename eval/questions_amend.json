@@ -1,0 +1,27 @@
+[
+  {"id": "M01", "type": "amendment", "question": "What were the total fees Tesla's auditor billed in 2025?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["18,070"]}]},
+  {"id": "M02", "type": "amendment", "question": "How much did Tesla pay PricewaterhouseCoopers in audit fees in 2025?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["16,485"]}]},
+  {"id": "M03", "type": "amendment", "question": "What were Tesla's audit fees in 2024?",
+   "facts": [{"ticker": "TSLA", "fy": [2024, 2025], "form": "10-K/A", "any": ["15,634"]}]},
+  {"id": "M04", "type": "amendment", "question": "How old is Tesla director Robyn Denholm?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["62"]}]},
+  {"id": "M05", "type": "amendment", "question": "In fiscal 2024, how old was Tesla director Robyn Denholm?",
+   "facts": [{"ticker": "TSLA", "fy": [2024], "form": "10-K/A", "any": ["61"]}]},
+  {"id": "M06", "type": "amendment", "question": "Who are some of the directors on Tesla's board?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["Denholm"]},
+             {"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["Ehrenpreis"]},
+             {"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["Gebbia"]}]},
+  {"id": "M07", "type": "amendment", "question": "What were Tesla's total auditor fees in 2024 compared with 2025?",
+   "facts": [{"ticker": "TSLA", "fy": [2024, 2025], "form": "10-K/A", "any": ["17,923"]},
+             {"ticker": "TSLA", "fy": [2025], "form": "10-K/A", "any": ["18,070"]}]},
+
+  {"id": "M08", "type": "regression", "question": "What were Tesla's total revenues in the most recent fiscal year?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K", "any": ["94,827"]}]},
+  {"id": "M09", "type": "regression", "question": "Where is Tesla headquartered?",
+   "facts": [{"ticker": "TSLA", "fy": [2025], "form": "10-K", "any": ["Austin"]}]},
+
+  {"id": "M10", "type": "abstain", "question": "What was Apple CEO Tim Cook's total compensation in fiscal 2025?", "facts": []},
+  {"id": "M11", "type": "abstain", "question": "What audit fees did Apple pay its auditor in fiscal 2025?", "facts": []}
+]

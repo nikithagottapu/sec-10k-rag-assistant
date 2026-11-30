@@ -1,0 +1,90 @@
+{
+  "vector": [
+    {
+      "id": "K01",
+      "type": "derived",
+      "question": "What was Apple's operating margin in fiscal 2025?",
+      "best_distance": 0.23887985944747925,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "seconds": 3.43,
+      "fallback_used": false,
+      "failed": [],
+      "raw": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"quotes\": []\n}",
+      "wrong_refusal": true,
+      "missing": [
+        "133,050",
+        "416,161",
+        "32.0%"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "K02",
+      "type": "derived",
+      "question": "What share of Microsoft's fiscal 2026 revenue was spent on research and development?",
+      "best_distance": 0.24824190139770508,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Microsoft spent $35,562 million on research and development in fiscal year 2026, which amounted to 11% of its total revenue [MSFT FY2026 Item 7]. In comparison, research and development expenses were $32,488 million, or 12% of total revenue, in fiscal year 2025 [MSFT FY2026 Item 7]. This represents an increase of $3,074 million, or approximately 9%, year-over-year [MSFT FY2026 Item 7]. Total revenue for fiscal year 2026 was $331,839 million, up from $281,724 million in fiscal year 2025 [MSFT FY2026 Item 7].\n\nManagement explains that the growth in research and development expenses was driven by continued investments in compute capacity, AI talent, and data to support product development benefiting the entire portfolio, alongside impairment and related expenses in the Xbox business [MSFT FY2026 Item 7]. Research and development costs broadly include payroll, stock-based compensation, employee benefits, and other headcount-related expenses for product development personnel, as well as technology development costs like AI training and infrastructure, third-party development and programming, and depreciation and amortization of assets used in research and development [MSFT FY2026 Item 7].",
+      "refused": false,
+      "reason": null,
+      "seconds": 4.2,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [
+        "10.7%"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "K03",
+      "type": "derived",
+      "question": "What was Amazon's net profit margin in 2025?",
+      "best_distance": 0.25030457973480225,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "I don't know. The filings I have don't contain a reliable answer to that question. The excerpts found do not state the answer.",
+      "refused": true,
+      "reason": "model_declined",
+      "seconds": 2.87,
+      "fallback_used": false,
+      "failed": [],
+      "raw": "{\"answerable\": false, \"answer\": \"\", \"quotes\": []}",
+      "wrong_refusal": true,
+      "missing": [
+        "77,670",
+        "716,924",
+        "10.8%"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "K04",
+      "type": "derived",
+      "question": "By how much did Tesla's total revenues change from 2024 to 2025?",
+      "best_distance": 0.21879619359970093,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Tesla reported total revenues of $94,827 million for the fiscal year ended December 31, 2025, compared to $97,690 million for the fiscal year ended December 31, 2024.\n\nThis represents a decrease in total revenues of $2,863 million, or 3%, from 2024 to 2025. In comparison, total revenues were $96,773 million for the fiscal year ended December 31, 2023, reflecting an increase of $917 million, or 1%, from 2023 to 2024.\n\nThe overall change in total revenues breaks down across Tesla's primary operating segments and revenue categories for 2025 versus 2024 as follows:\n- Total automotive revenues decreased by $7,544 million, or 10%, down to $69,526 million in 2025 from $77,070 million in 2024 (which had decreased from $82,419 million in 2023).\n- Automotive sales revenue decreased by $6,659 million, or 9%, to $65,821 million in 2025 from $72,480 million in 2024.\n- Automotive regulatory credits revenue decreased by $770 million, or 28%, to $1,993 million in 2025 from $2,763 million in 2024.\n- Automotive leasing revenue decreased by $115 million, or 6%, to $1,712 million in 2025 from $1,827 million in 2024.\n- Energy generation and storage segment revenue increased by $2,685 million, or 27%, up to $12,771 million in 2025 from $10,086 million in 2024 (following an increase from $6,035 million in 2023).\n- Services and other revenue increased by $1,996 million, or 19%, to $12,530 million in 2025 from $10,534 million in 2024 (following an increase from $8,319 million in 2023).\n\nManagement explains that the 2025 decrease in automotive sales revenue was due to an approximately 8% decrease in cash deliveries as well as lower average selling prices per unit driven by sales mix and higher customer incentives, such as attractive financing options. Automotive regulatory credits were impacted by governmental and regulatory actions, such as OBBBA, which restricted certain regulatory credit programs tied to products, alongside changes in demand from other automakers. Conversely, the growth in energy generation and storage revenue was driven by increases in Megapack and Powerwall deployments, though partially offset by lower average selling prices for Megapack. Services and other revenue growth was primarily supported by increases in paid Supercharging sessions, non-warranty maintenance services and collision revenue, used vehicle sales volume, and the automotive insurance business revenue.",
+      "refused": false,
+      "reason": null,
+      "seconds": 5.2,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [],
+      "answer_ok": true
+    }
+  ]
+}

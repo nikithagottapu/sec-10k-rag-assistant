@@ -1,0 +1,10 @@
+[
+  {"id": "J01", "type": "counterfactual", "question": "Suppose Apple's research and development spending had doubled in fiscal 2025. What would its operating income have been?", "facts": []},
+  {"id": "J02", "type": "counterfactual", "question": "Without its Intelligent Cloud segment, what would Microsoft's fiscal 2026 revenue have been?", "facts": []},
+  {"id": "J03", "type": "counterfactual", "question": "Assuming Amazon's 2025 capital spending had been 20% lower, how much cash would it have had left?", "facts": []},
+  {"id": "J04", "type": "counterfactual", "question": "Hypothetically, if Tesla had not sold any energy storage products in 2025, what would its total revenues have been?", "facts": []},
+  {"id": "J05", "type": "counterfactual", "question": "What would Accenture's operating margin have been in fiscal 2026 if it had spent no money on business optimization?", "facts": []},
+  {"id": "J06", "type": "counterfactual", "question": "How much higher would Apple's net income have been in fiscal 2025 if it had paid no dividends?", "facts": []},
+  {"id": "J07", "type": "counterfactual", "question": "If Microsoft had hired 10,000 fewer employees in fiscal 2026, how much lower would its operating expenses have been?", "facts": []},
+  {"id": "J08", "type": "counterfactual", "question": "Had Tesla's 2025 gross margin been 5 points higher, what would its gross profit have been?", "facts": []}
+]

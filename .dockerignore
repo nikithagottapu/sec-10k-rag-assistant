@@ -1,0 +1,11 @@
+.env
+.venv
+.git
+__pycache__
+*.docx
+eval/results
+
+# Only the finished index goes into the image, not the raw filings, chunks or local caches.
+data/*
+!data/chroma
+!data/index_version.txt

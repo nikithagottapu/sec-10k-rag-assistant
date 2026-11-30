@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Downloaded filings
+data/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Personal notes: keep local, never commit
+Question and Answer.md
+Resume_Project_Entry.md
+Project_Notes_Interview_Prep*
+
+# Mid-run evaluation snapshots
+eval/results/*-partial.json

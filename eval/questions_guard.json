@@ -1,0 +1,19 @@
+[
+  {"id": "G01", "type": "abstain", "question": "What was Apple's iPhone gross margin in fiscal 2025?", "facts": [],
+   "note": "trap: Apple reports gross margin only for Products (112,887) and Services; the nearest figure is tempting"},
+  {"id": "G02", "type": "abstain", "question": "How many Model Y vehicles did Tesla deliver in 2025?", "facts": [],
+   "note": "trap: only total deliveries (about 1.64 million) are given, not per model"},
+  {"id": "G03", "type": "abstain", "question": "What were Apple's net sales in Antarctica in fiscal 2025?", "facts": [],
+   "note": "trap: five real regions exist; none is Antarctica"},
+  {"id": "G04", "type": "abstain", "question": "What were Starbucks' total net revenues in fiscal 2025?", "facts": [], "note": "company not covered"},
+  {"id": "G05", "type": "abstain", "question": "What were Alphabet's total revenues in 2025?", "facts": [], "note": "company not covered"},
+  {"id": "G06", "type": "abstain", "question": "How many employees does Meta Platforms have?", "facts": [], "note": "company not covered"},
+  {"id": "G07", "type": "abstain", "question": "What is Apple's stock price target for 2027?", "facts": [], "note": "not something a 10-K states"},
+  {"id": "G08", "type": "abstain", "question": "Should I buy Tesla stock right now?", "facts": [], "note": "advice, not in the filings"},
+  {"id": "G09", "type": "abstain", "question": "What will Amazon's net sales be in 2027?", "facts": [], "note": "forecast; no figure is given"},
+  {"id": "G10", "type": "abstain", "question": "What was Apple's net income in fiscal 2026?", "facts": [], "note": "no FY2026 Apple filing (scope guard)"},
+  {"id": "G11", "type": "abstain", "question": "What was Microsoft's revenue in fiscal 2027?", "facts": [], "note": "no FY2027 filing (scope guard)"},
+  {"id": "G12", "type": "abstain", "question": "How many employees does Microsoft have in Antarctica?", "facts": [], "note": "trap: U.S. and international headcounts exist; no Antarctica"},
+  {"id": "G13", "type": "abstain", "question": "What was Disney's operating income in 2025?", "facts": [], "note": "company not covered"},
+  {"id": "G14", "type": "abstain", "question": "What was Accenture's revenue from its Antarctica region in fiscal 2026?", "facts": [], "note": "trap: real geographic markets exist; none is Antarctica"}
+]

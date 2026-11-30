@@ -1,0 +1,79 @@
+{
+  "vector": [
+    {
+      "id": "K01",
+      "type": "derived",
+      "question": "What was Apple's operating margin in fiscal 2025?",
+      "best_distance": 0.23887985944747925,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Apple reported an operating income of $133,050 million on total net sales of $416,161 million for fiscal year 2025 [AAPL FY2025 Item 8], resulting in an operating margin of approximately 31.97%. \n\nIn comparison, for fiscal year 2024, Apple reported an operating income of $123,216 million on total net sales of $391,035 million [AAPL FY2025 Item 8], which translates to an operating margin of approximately 31.51%. Operating income grew by $9,834 million, or about 7.98%, driven by increases across geographic and product segments, while total net sales increased by $25,126 million, or about 6.43%.\n\nThe operating performance in 2025 breaks down across reportable segments as follows:\n\n• Americas: Net sales of $178,353 million and operating income of $72,480 million [AAPL FY2025 Item 8]\n• Europe: Net sales of $111,032 million and operating income of $47,739 million [AAPL FY2025 Item 8]\n• Greater China: Net sales of $64,377 million and operating income of $26,917 million [AAPL FY2025 Item 8]\n• Japan: Net sales of $28,703 million and operating income of $13,955 million [AAPL FY2025 Item 8]\n• Rest of Asia Pacific: Net sales of $33,696 million and operating income of $14,586 million [AAPL FY2025 Item 8]\n\nManagement noted that the increase in Americas and Europe net sales was supported by higher net sales of iPhone and Services, while Japan and Rest of Asia Pacific benefited from higher iPhone, Services, and other product sales [AAPL FY2025 Item 7]. Conversely, Greater China net sales decreased primarily due to lower iPhone sales, offset partially by higher Mac sales [AAPL FY2025 Item 7]. Overall profitability was also impacted by total operating expenses of $62,151 million in fiscal year 2025, which included research and development expenses of $34,550 million and selling, general, and administrative expenses of $27,601 million [AAPL FY2025 Item 7].",
+      "refused": false,
+      "reason": null,
+      "seconds": 3.25,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "K02",
+      "type": "derived",
+      "question": "What share of Microsoft's fiscal 2026 revenue was spent on research and development?",
+      "best_distance": 0.24824190139770508,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Microsoft reported research and development expenses of $35,562 million, or 11% of total revenue, for fiscal year 2026 [MSFT FY2026 Item 7 OPERATING EXPENSES]. This compares to $32,488 million, or 12% of revenue, for fiscal year 2025 [MSFT FY2026 Item 7 OPERATING EXPENSES], representing an increase of $3.074 billion or 9%. Research and development expenses include payroll, stock-based compensation expense, employee benefits, and other headcount-related expenses associated with product development [MSFT FY2026 Item 7 OPERATING EXPENSES]. They also include technology development costs such as AI training and other infrastructure costs, third-party development and programming costs, and the depreciation and amortization of assets used to conduct research and development [MSFT FY2026 Item 7 OPERATING EXPENSES]. Management noted that the increase in fiscal year 2026 was driven by continued investments in compute capacity, AI talent, and data to support product development that benefits the entire portfolio, as well as impairment and other related expenses in the Xbox business [MSFT FY2026 Item 7 OPERATING EXPENSES].",
+      "refused": false,
+      "reason": null,
+      "seconds": 1.93,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [
+        "331,839",
+        "10.7%"
+      ],
+      "answer_ok": false
+    },
+    {
+      "id": "K03",
+      "type": "derived",
+      "question": "What was Amazon's net profit margin in 2025?",
+      "best_distance": 0.25030457973480225,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Amazon reported a net profit (net income) of $77,670 million on total net sales of $716,924 million for fiscal year 2025 [AMZN FY2025 Item 8 Financial Statements and Supplementary Data], resulting in a net profit margin of approximately 10.83%. This compares to a net income of $59,248 million on total net sales of $637,959 million in fiscal year 2024 [AMZN FY2025 Item 8 Financial Statements and Supplementary Data], which represented a net profit margin of approximately 9.29%. In fiscal year 2023, net income was $30,425 million on total net sales of $574,785 million [AMZN FY2025 Item 8 Financial Statements and Supplementary Data], yielding a net profit margin of approximately 5.29%. The net profit margin is calculated by dividing net income by total net sales for each respective year.",
+      "refused": false,
+      "reason": null,
+      "seconds": 3.13,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [],
+      "answer_ok": true
+    },
+    {
+      "id": "K04",
+      "type": "derived",
+      "question": "By how much did Tesla's total revenues change from 2024 to 2025?",
+      "best_distance": 0.21879619359970093,
+      "blocked_by_relevance": false,
+      "recall": 1.0,
+      "context_recall": 1.0,
+      "right_filing": 1.0,
+      "answer": "Tesla's total revenues decreased by $2,863 million, or 3%, from $97,690 million in the year ended December 31, 2024 to $94,827 million in the year ended December 31, 2025.\n\nIn fiscal year 2024, total revenues stood at $97,690 million (compared to $96,773 million in 2023), before declining to $94,827 million in fiscal year 2025. This change breaks down across the company's reporting segments as follows: Automotive sales revenue fell from $72,480 million in 2024 to $65,821 million in 2025; Automotive regulatory credits dropped from $2,763 million to $1,993 million; Automotive leasing decreased from $1,827 million to $1,712 million; Services and other revenue grew from $10,534 million to $12,530 million; and Energy generation and storage segment revenue rose from $10,086 million to $12,771 million.\n\nManagement noted that the overall revenue decline was driven by lower automotive revenues, specifically a decrease in cash deliveries and lower average selling prices per unit due to sales mix and higher customer incentives such as attractive financing options, along with restricted regulatory credit programs and lower demand from other automakers. These decreases were partially offset by growth in the energy generation and storage segment from increased Megapack and Powerwall deployments, as well as higher services and other revenue driven by paid Supercharging sessions, non-warranty maintenance services and collision revenue, used vehicle sales volume, and the automotive insurance business.",
+      "refused": false,
+      "reason": null,
+      "seconds": 7.79,
+      "fallback_used": false,
+      "wrong_refusal": false,
+      "missing": [],
+      "answer_ok": true
+    }
+  ]
+}

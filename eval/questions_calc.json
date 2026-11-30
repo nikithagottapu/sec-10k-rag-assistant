@@ -1,0 +1,10 @@
+[
+  {"id": "K01", "type": "derived", "question": "What was Apple's operating margin in fiscal 2025?",
+   "facts": [{"ticker": "AAPL", "fy": [2025], "any": ["133,050"]}, {"ticker": "AAPL", "fy": [2025], "any": ["416,161"]}, {"answer_only": true, "any": ["32.0%", "31.97", "32%"]}]},
+  {"id": "K02", "type": "derived", "question": "What share of Microsoft's fiscal 2026 revenue was spent on research and development?",
+   "facts": [{"ticker": "MSFT", "fy": [2026], "any": ["35,562"]}, {"ticker": "MSFT", "fy": [2026], "any": ["331,839"]}, {"answer_only": true, "any": ["10.7%", "10.72", "10.7 %"]}]},
+  {"id": "K03", "type": "derived", "question": "What was Amazon's net profit margin in 2025?",
+   "facts": [{"ticker": "AMZN", "fy": [2025], "any": ["77,670"]}, {"ticker": "AMZN", "fy": [2025], "any": ["716,924"]}, {"answer_only": true, "any": ["10.8%", "10.83", "10.8 %"]}]},
+  {"id": "K04", "type": "derived", "question": "By how much did Tesla's total revenues change from 2024 to 2025?",
+   "facts": [{"ticker": "TSLA", "fy": [2024], "any": ["97,690"]}, {"ticker": "TSLA", "fy": [2025], "any": ["94,827"]}, {"answer_only": true, "any": ["2,863", "2.9 billion"]}]}
+]
